@@ -1,0 +1,115 @@
+<div align="center">
+
+# 송창기 · 기록관리 × AI
+
+**공공의 기록을, 실제로 돌아가는 AI 시스템으로 만듭니다.**
+
+[![국가기록원](https://img.shields.io/badge/국가기록원-기록관리교육센터_·_인공지능_담당-1f4e79?style=for-the-badge)](https://changgi.archives.ai.kr/)
+[![공업연구사](https://img.shields.io/badge/공업연구사-Senior_Researcher-2e7d32?style=for-the-badge)](https://changgi.archives.ai.kr/)
+[![라이브 서비스](https://img.shields.io/badge/지금_열리는_서비스-5종-b8860b?style=for-the-badge)](#-지금-열려-있는-다섯-서비스)
+
+[**쇼케이스 · 이력서**](https://changgi.archives.ai.kr/) · [**플러그인 마켓플레이스**](https://changgi.github.io/korea-archive-marketplace/) · [**GitHub Pages 모음**](#-github-pages-모음) · [**English**](#english)
+
+</div>
+
+---
+
+## 💡 한 줄 소개
+
+> 국가기록원에서 기록관리 교육을 기획·운영하면서, **망분리된 공공기관 PC에서도 파일이 밖으로 나가지 않는 업무 하네스**, **한문을 모르는 사람도 1분 만에 읽는 고문서 체험실**, **기관 데이터를 AI 에이전트에 잇는 MCP 서버**를 만들어 운영합니다.
+> 기획서가 아니라 **지금 접속되는 주소**로 증명합니다.
+
+- 🏛️ **국가기록원 기록관리교육센터** — 집합교육 담당(인공지능), 공업연구사
+- 🎓 前 한국저작권위원회 5급 · 고려대학교 임베디드소프트웨어 석사 · 군산대학교 컴퓨터정보공학·영어영문학
+- 🧭 관심사 — 기록관리 MCP, 고문서·한문 판독, 무전송(0바이트) 분석, 공공 AI 교육
+
+---
+
+## 🚀 지금 열려 있는 다섯 서비스
+
+| # | 서비스 | 무엇을 하나 | 바로 열기 | 실측 |
+|---|---|---|---|---|
+| 1 | **기록관리 × AI 쇼케이스** | 이력서·포트폴리오·다섯 서비스 런처 | [changgi.archives.ai.kr](https://changgi.archives.ai.kr/) | — |
+| 2 | **archive-tools** — 고문서 한 장 · 1분 체험실 | 고문서 200편을 원격 MCP로 읽고, 훼손된 빈칸(□)까지 근거와 함께 추정 | [체험실](https://archive-tools-web.archives.ai.kr/) · [발표 허브](https://archive-tools-web.archives.ai.kr/presentation/) · [3D 전시관](https://archive-tools-web.archives.ai.kr/presentation/gallery-3d.html) | 13 도구 · 726 고문서 · 939 ms |
+| 3 | **kofiu-harness** — 0바이트 업무 하네스 | 망분리 PC에서 원문을 한 바이트도 내보내지 않고 개인정보 마스킹·이상거래 분석 | [하네스](https://kofiu.archives.ai.kr/harness/) · [강의 포털](https://changgi.github.io/kofiu-ai-lecture-2026/) | **417/417** 시험 · **0 바이트** 전송 |
+| 4 | **archive-bm-tools** — 기록물관리기준표 MCP | 법정 보존기간·위임 추적·연혁을 28개 법령에서 조회 | [웹](https://archive-bm-tools-web.archives.ai.kr/) · [1클릭 체험 3종](https://archive-bm-tools-web.archives.ai.kr/promo/#demo) | **176/176** 시험 · 10,084 행 |
+| 5 | **korea-archive-mcp** — 43채널 통합검색 | 전 세계 43개 문서고·채널을 한국어 한 문장으로 동시 검색 (미국·영국·프랑스·네덜란드·일본·호주·뉴질랜드·한국 + EU 집계 + 국제기구 3) | [통합검색](https://korea.archives.ai.kr/) · [43채널 상태판](https://korea-archive-mcp.vercel.app/channels) | **43 채널** · 20 도구 |
+
+> 🧩 다섯 서비스를 Claude에 한 번에 붙이는 카탈로그 — **[korea-archive-marketplace](https://changgi.github.io/korea-archive-marketplace/)** (검색 · 카테고리 필터 · 설치 명령 원클릭 복사)
+
+---
+
+## 📊 주요 수치
+
+| 지표 | 값 | 무엇을 센 것인가 |
+|---|---|---|
+| 회귀 시험 | **417 / 417** | `kofiu-harness` `run_all_tests.sh` (타 기관 프리셋 47 포함) |
+| 회귀 시험 | **176 / 176** | `archive-bm-tools` 스킬 45종 계산·보호 훅 (Python 3.10~3.13) |
+| 검색 채널 | **43 채널** | `korea-archive-mcp` — 국내 20 · 국외 21 · 자체 2 (국외 21 = 7개국 17 + EU 집계 1 + 국제기구 3) |
+| 외부 전송 | **0 바이트** | `kofiu-harness` 무전송 분석기 — 원문은 브라우저 밖으로 나가지 않음 |
+| 고문서 코퍼스 | **726 건 · 200편** | `archive-tools` 「고문서 한 장」 (빈칸 후보 373자리) |
+
+수치는 2026-12-04 라이브 호출로 확인한 값입니다.
+
+---
+
+## 🗓️ 2026년 주요 활동
+
+| 기간 | 활동 | 결과 |
+|---|---|---|
+| 2026.12 | **2026 비 마이 에이전트** (과기정통부·NIA 주최, 카카오 주관) | 팀 「창기창기」 **접수번호 0381** · `archive-tools` 출품 (기획서 22쪽 · 5분 시연 영상 · 운영 엔드포인트) |
+| 2026.12 | **2026 바이브 코딩 페스타** | **2작품 접수** — ① 0B AI 업무 하네스(`fe_1c36641e`) ② 고문서 한 장(`fe_402744d1`) |
+| 2026.12.18 | **공공AX 언컨퍼런스 2026** 발제 | **UC137** — 기록관리 MCP 3종으로 공공 실무자의 AI 활용 나눔 · [발제 허브](https://uc261218.pubax.org) |
+| 2026.12.21 | **금융정보분석원(KoFIU) 전 직원 특강** | 「생성형 인공지능(AI) 활용 역량 강화」 120분 · 상시학습 2시간 · [강의 포털](https://changgi.github.io/kofiu-ai-lecture-2026/) |
+
+---
+
+## 🧰 대표 저장소
+
+| 저장소 | 설명 |
+|---|---|
+| [**korea-archive-marketplace**](https://github.com/changgi/korea-archive-marketplace) | 43개 문서고 한국 기록 발굴 Claude 플러그인 — 도구 20종 + 전문 스킬 11종 |
+| [**korea-archive-mcp**](https://github.com/changgi/korea-archive-mcp) | 43채널 통합검색 원격 MCP 서버 (Node · 커넥터 주소 하나로 사용) |
+| [**archive-tools**](https://github.com/changgi/archive-tools) | 고문서 한 장 · 빈칸(□) 추정 엔진 `curation_lacuna` · 3D 전시관 |
+| [**archive-bm-tools**](https://github.com/changgi/archive-bm-tools) | 기록물관리기준표·보존기간·법령 추적 MCP (스킬 45종) |
+| [**kofiu-ai-lecture-2026**](https://github.com/changgi/kofiu-ai-lecture-2026) | KoFIU 특강 포털 · 0바이트 업무 하네스 · ANA 스탠드얼론 |
+
+---
+
+## 🌐 GitHub Pages 모음
+
+| 페이지 | 주소 |
+|---|---|
+| 플러그인 마켓플레이스 카탈로그 | https://changgi.github.io/korea-archive-marketplace/ |
+| korea-archive-mcp 소개 · 예제 15선 · 30곳 탐방 | https://changgi.github.io/korea-archive-mcp/ |
+| archive-tools 발표 허브 · 3D 전시관 | https://changgi.github.io/archive-tools/presentation/ |
+| archive-bm-tools 발표 · 체험 | https://changgi.github.io/archive-bm-tools/ |
+| KoFIU 특강 포털 | https://changgi.github.io/kofiu-ai-lecture-2026/ |
+
+---
+
+## ✍️ 기록 밖의 기록
+
+- **블로그 「그 빛나는 기록」** — [blog.naver.com/chgsong](https://blog.naver.com/chgsong)
+- **Instagram** — [@changgi2021](https://www.instagram.com/changgi2021/)
+- **Threads** — [@changgisong](https://www.threads.com/@changgisong)
+
+---
+
+## English
+
+**Song Chang-gi** — Senior Researcher at the **National Archives of Korea**, Records Management Education Center (AI). I turn public records and regulations into AI systems that actually run.
+
+- **archive-tools** — an MCP server and reading room for 200 old Korean documents (13 tools, 726 documents), including a gap-inference engine that annotates damaged characters with evidence instead of overwriting them. [Live](https://archive-tools-web.archives.ai.kr/)
+- **kofiu-harness** — an air-gapped work harness: **0 bytes** of source text ever leave the browser, **417/417** regression tests. [Live](https://kofiu.archives.ai.kr/harness/)
+- **archive-bm-tools** — retention schedules and legal-basis tracking from 28 statutes, **176/176** tests, 10,084 rows. [Live](https://archive-bm-tools-web.archives.ai.kr/)
+- **korea-archive-mcp** — one Korean sentence searches **43 archives** across 8 countries, the EU aggregator and three international bodies. [Live](https://korea.archives.ai.kr/)
+- **korea-archive-marketplace** — a Claude plugin marketplace and catalog for all of the above. [Catalog](https://changgi.github.io/korea-archive-marketplace/)
+
+2026: Be My Agent (MSIT·NIA·Kakao) entry **0381** with `archive-tools`; Vibe Coding Festa 2 works; Public AX Unconference talk **UC137**; KoFIU all-staff AI lecture.
+
+---
+
+<div align="center">
+<sub>기록관리 × AI · 국가기록원 · 2026</sub>
+</div>
