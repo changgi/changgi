@@ -11,6 +11,7 @@
 [![회귀 시험](https://img.shields.io/badge/회귀_시험-417_/_417-2e7d32?style=for-the-badge)](https://kofiu.archives.ai.kr/harness/)
 [![외부 전송](https://img.shields.io/badge/외부_전송-0_B-1f4e79?style=for-the-badge)](https://kofiu.archives.ai.kr/harness/#analyzer)
 [![통합검색](https://img.shields.io/badge/통합검색-43_채널-6a1b9a?style=for-the-badge)](https://korea.archives.ai.kr/)
+[![디자인 감사](https://img.shields.io/badge/디자인_17선-100.0_A+-b8860b?style=for-the-badge)](https://changgi.archives.ai.kr/#today)
 
 [**전시장 · 포트폴리오**](https://changgi.archives.ai.kr/) · [**archive-tools**](https://archive-tools-web.archives.ai.kr/presentation/studio.html?tour=1) · [**kofiu-harness**](https://kofiu.archives.ai.kr/harness/) · [**korea-archive-mcp**](https://korea.archives.ai.kr/) · [**마켓플레이스**](https://korea-archive-marketplace.archives.ai.kr/) · [English](#english)
 
@@ -25,7 +26,7 @@
 | **현재** | **국가기록원** 기록관리교육센터 (성남분원) — 공업연구사 · 기록관리 전문교육 기획·운영 · 인공지능 담당 |
 | **전문** | 공공 기록관리 AX · 기록관리 MCP · 망분리 0바이트 업무 하네스 · 고문서·한문 판독 |
 | **학력** | 고려대학교 임베디드소프트웨어 **석사** · 군산대학교 컴퓨터정보공학·영어영문학 **학사** |
-| **공개 자산** | 라이브 작품 **28점** — 전부 `*.archives.ai.kr`에서 지금 열립니다 |
+| **공개 자산** | 라이브 작품 **28점** — 전부 `*.archives.ai.kr`에서 지금 열립니다 · 디자인 17선 감사 **100.0 A+** |
 | **연락** | [warpies@gmail.com](mailto:warpies@gmail.com) · [GitHub](https://github.com/changgi) · [블로그](https://blog.naver.com/chgsong) |
 
 > 기획서가 아니라 **지금 접속되는 주소**로 증명합니다.
@@ -41,7 +42,8 @@
 
 **국가기록원에서 한 일**
 
-- 기록관리 MCP·AI 업무 하네스 등 **공개 작품 28점**을 직접 설계·구축·운영 — 회귀 시험 **417/417**·**176/176** 통과, 외부 전송 **0 바이트**
+- 기록관리 MCP·AI 업무 하네스 등 **공개 작품 28점**을 직접 설계·구축·운영 — 회귀 시험 **417/417**·**176/176**·골든 **177/177** 통과, 외부 전송 **0 바이트**
+- 2026-12-06 밤, **FIU 특강 포털 8쪽**(42초 인트로 영상·설립 25주년 6대 지표·발표자/퀴즈/실습/FAQ)과 **신규 6종 KO/EN·원클릭 .zip**, 기록·공공 **5곳 A4 1장 결재용 브리핑**을 완성 — 모두 라이브 **100.0 A+**
 - **금융정보분석원(KoFIU) 전 직원 특강** 「생성형 인공지능(AI) 활용 역량 강화」 기획·강의 — 120분 · 상시학습 2시간 · 2026-12-21
 - **공공AX 언컨퍼런스 2026** 발제 **UC137** — 「공무원이 만든 기록관리 MCP 3종 실전 운영기」 · 2026-12-18
 - **2026 비 마이 에이전트**(과기정통부·NIA 주최, 카카오 주관) 팀 「창기창기」 **접수번호 0381** · `archive-tools` 출품
@@ -79,9 +81,9 @@
 | # | 작품 | 핵심 수치 |
 |---|---|---|
 | 01 | **[archive-tools](https://archive-tools-web.archives.ai.kr/presentation/studio.html?tour=1)** — 고문서 한 장, 1분이면 읽힌다. | 13 MCP 도구 · 726 문서 · 939 ms |
-| 04 | **[korea-archive-mcp](https://korea.archives.ai.kr/)** — 8개국 43채널, 한 문장으로. | 43 채널 · 8 개국 · 20 도구 |
-| 08 | **[project-eun](https://project-eun.archives.ai.kr/)** — 20년 기관사가 스크롤이 되다. | 24 연혁 · 5 단계 · 3형식 인용 |
-| 10 | **[archives-restore-kr](https://archives-restore-kr.archives.ai.kr/)** — 훼손된 기록, 복원 전에 진단한다. | 45 사례 · 8 발주 문서 · KO·EN |
+| 04 | **[korea-archive-mcp](https://korea.archives.ai.kr/)** — 8개국 43채널, 한 문장으로. | 43 채널 · 8 개국 · 20 도구 · 골든 177/177 · 콘솔 CSV |
+| 08 | **[project-eun](https://project-eun.archives.ai.kr/)** — 20년 기관사가 스크롤이 되다. | 24 연혁 · 5 단계 · A4 연구 브리핑 |
+| 10 | **[archives-restore-kr](https://archives-restore-kr.archives.ai.kr/)** — 훼손된 기록, 복원 전에 진단한다. | 45 사례 · 8 발주 문서 · A4 보존 브리핑 · KO·EN |
 | 11 | **[korea-archive-marketplace](https://korea-archive-marketplace.archives.ai.kr/)** — 기록관리 AI, 한 번에 설치한다. | 1 플러그인 · 3 원격 MCP · 11 스킬 |
 | 14 | **[kamp-records-collab](https://kamp-records-collab.archives.ai.kr/)** — 50개 기록관, 한 화면에서 비교한다. | 50 기관 · 36 탭 · 27 AI 분석 |
 
@@ -91,23 +93,23 @@
 |---|---|---|
 | 03 | **[archive-bm-tools](https://archive-bm-tools-web.archives.ai.kr/promo/)** — 보존기간을, 에이전트가 답한다. | 10,084 기준표 행 · 176/176 시험 · 16/16 실호출 |
 | 05 | **[UC137 · public-ax](https://changgi.archives.ai.kr/public-ax.html)** — 공무원이 만든 MCP 3종, 무대에 서다. | 12.18 발제 · 3 서버 · 44 도구 |
-| 07 | **[open-go-kr-archive](https://open-go-kr-archive.archives.ai.kr/)** — 112만 건의 공개 판정을, 다시 계산하다. | 112만 건 · 5 판정 프리셋 · CSV·.doc |
-| 09 | **[nara-ai-project](https://nara-ai-project.archives.ai.kr/)** — 판독에서 이관까지, 11단계. | 11 단계 · 47 MCP 도구 · 4 HITL 게이트 |
+| 07 | **[open-go-kr-archive](https://open-go-kr-archive.archives.ai.kr/)** — 112만 건의 공개 판정을, 다시 계산하다. | 112만 건 · 5 판정 프리셋 · A4 결재 브리핑 |
+| 09 | **[nara-ai-project](https://nara-ai-project.archives.ai.kr/)** — 판독에서 이관까지, 11단계. | 11 단계 · 47 MCP 도구 · A4 심의 브리핑 |
 
 ### 해외 · 연구
 
 | # | 작품 | 핵심 수치 |
 |---|---|---|
-| 06 | **[global-archive-research-monitor](https://global-archive.archives.ai.kr/)** — 유럽 47개국, 6,336만 건을 한 장에. | 6,336만 건 · 47 개국 · 3 인용 형식 |
+| 06 | **[global-archive-research-monitor](https://global-archive.archives.ai.kr/)** — 유럽 47개국, 6,336만 건을 한 장에. | 6,336만 건 · 47 개국 · A4 수집 브리핑 · KO·EN |
 | 13 | **[kara-project](https://kara-project.archives.ai.kr/)** — 한국 기록 500만 페이지, 6년 계획. | 500만 페이지 · 15 메타 축 · 6년 로드맵 |
-| 23 | **[chosen-joseon-lecture](https://chosen-joseon-lecture.archives.ai.kr/)** — 같은 나라, 이름을 바꾸면 4,066건. | 488장 덱 · 106장 실연본 · 978 원문 링크 |
-| 24 | **[korea-records-paper-v20](https://korea-records-paper-v20.archives.ai.kr/)** — 수치 하나를 바꾸면, 연쇄를 추적한다. | 103쪽 논문 · 1,943 쿼리 · 재현 15/15 |
+| 23 | **[chosen-joseon-lecture](https://chosen-joseon-lecture.archives.ai.kr/)** — 같은 나라, 이름을 바꾸면 4,066건. | 488장 덱 · 106장 실연본 · KO·EN · ZIP 6 |
+| 24 | **[korea-records-paper-v20](https://korea-records-paper-v20.archives.ai.kr/)** — 수치 하나를 바꾸면, 연쇄를 추적한다. | 103쪽 논문 · 1,943 쿼리 · KO·EN · ZIP 5 |
 
 ### AI 하네스
 
 | # | 작품 | 핵심 수치 |
 |---|---|---|
-| 02 | **[kofiu-harness](https://kofiu.archives.ai.kr/harness/)** — 파일은 PC를 떠나지 않는다. | 417/417 시험 · 0 B 전송 · 46 ms |
+| 02 | **[kofiu-harness](https://kofiu.archives.ai.kr/harness/)** — 파일은 PC를 떠나지 않는다. | 417/417 시험 · 0 B 전송 · 포털 8쪽 A+ · 42초 인트로 |
 
 ### AI · 에이전트
 
@@ -115,9 +117,9 @@
 |---|---|---|
 | 15 | **[council-hub](https://council-hub.archives.ai.kr/)** — 한 명의 답보다, 41명의 토론. | 41 에이전트 · 4 토론 모드 · 100 API |
 | 16 | **[openclaw-serverless](https://openclaw-serverless.archives.ai.kr/)** — AWS 서버리스 챗봇, 14단계면 끝. | 14 자동 단계 · 1 설정 파일 · ARM64 |
-| 25 | **[meeting-copilot](https://meeting-copilot.archives.ai.kr/)** — 상대가 말을 끝내기 전에, 답변이 준비된다. | 689 테스트 · 100% 질문 감지 · 21 ms |
-| 26 | **[discord-ai-assistant](https://discord-ai-assistant.archives.ai.kr/)** — 법령 조문까지 붙여 답하는 교육센터 비서. | 91+ MCP 도구 · 583 테스트 · v14.0 |
-| 27 | **[openclaw-framework](https://openclaw.archives.ai.kr/)** — 내 PC에서 도는 기록관리 에이전트 다섯. | 게이트웨이 :18789 · MCP 5 · 100 테스트 |
+| 25 | **[meeting-copilot](https://meeting-copilot.archives.ai.kr/)** — 상대가 말을 끝내기 전에, 답변이 준비된다. | 689 테스트 · 100% 질문 감지 · KO·EN · ZIP 5 |
+| 26 | **[discord-ai-assistant](https://discord-ai-assistant.archives.ai.kr/)** — 법령 조문까지 붙여 답하는 교육센터 비서. | MCP 102 도구 · 585 테스트 · KO·EN · ZIP 5 |
+| 27 | **[openclaw-framework](https://openclaw.archives.ai.kr/)** — 내 PC에서 도는 기록관리 에이전트 다섯. | 게이트웨이 :18789 · MCP 5 · KO·EN · ZIP 5 |
 
 ### 자동화 · 콘텐츠
 
@@ -128,7 +130,7 @@
 | 18 | **[schedule-video-maker](https://schedule-video-maker.archives.ai.kr/)** — 12개월 일정이 영상이 된다. | 12 월 항목 · 11 CLI 옵션 · 5 전환 |
 | 19 | **[design-studio](https://design-studio.archives.ai.kr/)** — PDF 한 장이 디자인이 된다. | 1,871 줄 · 29/29 검증 · 20 MB |
 | 20 | **[telegram-hwp-bot](https://telegram-hwp-bot.archives.ai.kr/)** — 회의는 텔레그램에서, 공문은 HWPX로. | 7 봇 명령 · HWPX · 127 줄 생성기 |
-| 28 | **[socialos](https://socialos.archives.ai.kr/)** — 전략에서 카드뉴스까지, 한 화면. | 14,331 줄 TS · 7 전략 도구 · 18 업적 |
+| 28 | **[socialos](https://socialos.archives.ai.kr/)** — 전략에서 카드뉴스까지, 한 화면. | 14,331 줄 TS · 7 전략 도구 · KO·EN · ZIP 5 |
 
 ### 개발 · 도구
 
@@ -149,6 +151,8 @@
 | 외부 전송 | **0 바이트** | `kofiu-harness` 무전송 분석기 — 원문은 브라우저 밖으로 나가지 않음 |
 | 고문서 코퍼스 | **726 건 · 200편** | `archive-tools` 「고문서 한 장」 (빈칸 후보 373자리) |
 | 공개 작품 | **28 점** | 핵심 12 + Claude 웹세션 아카이브 16 — 2026-12-06 기준 |
+| 골든 시험 | **177 / 177** | `korea-archive-mcp` — WAF 차단을 코드 결함과 분리(0 ❌ · 0 ⛔) |
+| 디자인 감사 | **100.0 A+** | 「AI 디자인 17선」 — FIU 포털 8쪽 · 신규 6종 12화면 · 콘솔 |
 
 ---
 
@@ -191,7 +195,9 @@
 
 - **archive-tools** — 726 old Korean documents through 13 MCP tools, with evidence for 373 damaged gaps. [Live](https://archive-tools-web.archives.ai.kr/presentation/studio.html?tour=1)
 - **kofiu-harness** — **0 bytes** leave the browser; **417/417** regression tests. [Live](https://kofiu.archives.ai.kr/harness/)
-- **korea-archive-mcp** — one Korean sentence searches **43 archives** in 8 countries. [Live](https://korea.archives.ai.kr/)
+- **korea-archive-mcp** — one Korean sentence searches **43 archives** in 8 countries, with a golden set at **177/177**. [Live](https://korea.archives.ai.kr/)
+- **FIU lecture portal** — eight pages (home, harness, prompts, Blender, presenter, quiz, practice, FAQ), a 42-second intro film and six figures for the unit's 25th year, all at **100.0 A+**. [Live](https://kofiu.archives.ai.kr/)
+- **Six web-session works** — lecture, SCI paper, meeting copilot, records assistant, agent gateway and social desk, each with a Korean/English switch and a one-click .zip. [Gallery](https://changgi.archives.ai.kr/#catalog)
 - **archive-bm-tools** — 10,084 statutory retention rows, **176/176** tests. [Live](https://archive-bm-tools-web.archives.ai.kr/promo/)
 - **korea-archive-marketplace** — a Claude plugin that installs the whole records stack. [Catalog](https://korea-archive-marketplace.archives.ai.kr/)
 
