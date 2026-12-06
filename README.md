@@ -53,6 +53,18 @@
 
 ---
 
+## 🧱 기술 스택
+
+| 층 | 쓰는 것 |
+|---|---|
+| 언어 | Python 3.10–3.13 · TypeScript · Node.js |
+| AI · MCP | MCP 서버(Node·Python) · Claude Agent Skills·플러그인 · RAG · Gemini/OpenAI API |
+| 웹 | Next.js 15·16 · React 19 · Three.js · GSAP · Tailwind CSS |
+| 데이터 · 배포 | Supabase(Postgres·Realtime) · Vercel(prebuilt 배포) · GitHub Actions · GitHub Pages |
+| 기록 표준 | 보존기간 기준표·법령 추적 · IIIF 캔버스 · RIS/인용 각주 · 무결성(해시) 검증 |
+
+---
+
 ## 🗓️ 2026년 주요 활동
 
 | 기간 | 활동 | 결과 |
