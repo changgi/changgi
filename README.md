@@ -209,7 +209,18 @@
 
 - **블로그 「그 빛나는 기록」** — [blog.naver.com/chgsong](https://blog.naver.com/chgsong)
 - **Instagram** — [@changgi2021](https://www.instagram.com/changgi2021/) · **Threads** — [@changgisong](https://www.threads.com/@changgisong)
-- **저서** — 『고문서 한 장으로 읽는 조선의 일상』(65쪽) · 『공무원을 위한 망분리·0바이트 AI 업무 하네스』(47쪽) · 영문판 2종
+
+### 📚 저서 — 5종 · 한·영 10권 (2026.12.05–06 · 합계 582쪽)
+
+| # | 제목 | 분야 | 쪽수 (한 / 영) | 구성 · 실측 |
+|---|---|---|---|---|
+| 1 | **『AI, 300년 전의 일기를 펼치다』**<br>*The Secret Diaries of Old Joseon* | 역사 교양 · 고문서 | 95 / 122 | 5부 20장 · 문서 카드 46 · 삽화 8 |
+| 2 | **『내 책상 위 조용한 천재 비서』**<br>*The Zero-Leak AI Playbook* | 공공 AI 실무 | 68 / 77 | 4부 16장 · 회귀 417/417 · 삽화 8 |
+| 3 | **『혼자서 28개 서비스를 만들었다』**<br>*Solo Ship* | 1인 개발 · 실전 | 38 / 40 | 10장 · 라이브 28점 · 서버비 $0 · 삽화 8 |
+| 4 | **『108만 건의 의심거래, AI로 30분』**<br>*Air-Gapped Finance* | 금융 · 컴플라이언스 | 33 / 37 | 10장 · R1–R13 · 63조문 · 삽화 8 |
+| 5 | **『43개 국가 기록을 내 AI 비서에게 연결하는 법』**<br>*MCP in the Real World* | MCP · 공공 아카이브 | 36 / 36 | 10장 · 43채널 · 13도구 · 삽화 8 |
+
+전 10권 **epubcheck 5.4.0 오류·경고 0**, 권당 삽화 **8점**, Amazon KDP·애플 북스 규격(표지 1600×2560 · EPUB 3.0 · Kindle Create DOCX). 표지와 실측 쪽수는 [포트폴리오 저서 섹션](https://changgi.archives.ai.kr/#books)에 있습니다. ISBN은 발급 전이며 어느 스토어에도 등록하지 않았습니다.
 
 ---
 
@@ -221,6 +232,7 @@
 
 - **44-second intro film** — 1280×720, five scenes, playing from the hero and film sections (GitHub Pages Range **206**, poster 44 KB). [Watch](https://changgi.archives.ai.kr/#film)
 - **Two working harnesses** — **[cinema-kinetic-video](https://github.com/changgi/kofiu-ai-lecture-2026/tree/main/tools/cinema-kinetic-harness)** v2.1 turns a JSON storyboard into a cinematic explainer with beat-synced cuts and `--export-srt` captions (it built the intro film), and **[ui-craft-and-anti-slop](https://github.com/changgi/changgi-portfolio/tree/main/tools/ui-craft-harness)** v1.1 audits six UI rules across the whole gallery (**29/29** PASS; defect fixtures 5/6 FAIL, clean fixtures 6/6 PASS).
+- **Books** — five titles in ten volumes (582 pages): *The Secret Diaries of Old Joseon*, *The Zero-Leak AI Playbook*, *Solo Ship*, *Air-Gapped Finance* and *MCP in the Real World*. Every volume passes epubcheck 5.4.0 with zero errors and warnings, carries eight plates, and is built to KDP and Apple Books spec (1600×2560 covers). [Covers and page counts](https://changgi.archives.ai.kr/#books)
 - **archive-tools** — 726 old Korean documents through 13 MCP tools, with evidence for 373 damaged gaps. [Live](https://archive-tools-web.archives.ai.kr/presentation/studio.html?tour=1)
 - **kofiu-harness** — **0 bytes** leave the browser; **417/417** regression tests. [Live](https://kofiu.archives.ai.kr/harness/)
 - **korea-archive-mcp** — one Korean sentence searches **43 archives** in 8 countries, with a golden set at **177/177**. [Live](https://korea.archives.ai.kr/)
