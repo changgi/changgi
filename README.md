@@ -7,7 +7,7 @@
 국가기록원 기록관리교육센터 · **공업연구사** (인공지능 담당)<br>
 공공 기록관리 × MCP × 망분리 AI 업무 하네스 — 설계 · 구축 · 교육
 
-[![라이브 작품](https://img.shields.io/badge/LIVE-22개의_작품-b8860b?style=for-the-badge)](https://changgi.archives.ai.kr/#catalog)
+[![라이브 작품](https://img.shields.io/badge/LIVE-28개의_작품-b8860b?style=for-the-badge)](https://changgi.archives.ai.kr/#catalog)
 [![회귀 시험](https://img.shields.io/badge/회귀_시험-417_/_417-2e7d32?style=for-the-badge)](https://kofiu.archives.ai.kr/harness/)
 [![외부 전송](https://img.shields.io/badge/외부_전송-0_B-1f4e79?style=for-the-badge)](https://kofiu.archives.ai.kr/harness/#analyzer)
 [![통합검색](https://img.shields.io/badge/통합검색-43_채널-6a1b9a?style=for-the-badge)](https://korea.archives.ai.kr/)
@@ -25,7 +25,7 @@
 | **현재** | **국가기록원** 기록관리교육센터 (성남분원) — 공업연구사 · 기록관리 전문교육 기획·운영 · 인공지능 담당 |
 | **전문** | 공공 기록관리 AX · 기록관리 MCP · 망분리 0바이트 업무 하네스 · 고문서·한문 판독 |
 | **학력** | 고려대학교 임베디드소프트웨어 **석사** · 군산대학교 컴퓨터정보공학·영어영문학 **학사** |
-| **공개 자산** | 라이브 작품 **22점** — 전부 `*.archives.ai.kr`에서 지금 열립니다 |
+| **공개 자산** | 라이브 작품 **28점** — 전부 `*.archives.ai.kr`에서 지금 열립니다 |
 | **연락** | [warpies@gmail.com](mailto:warpies@gmail.com) · [GitHub](https://github.com/changgi) · [블로그](https://blog.naver.com/chgsong) |
 
 > 기획서가 아니라 **지금 접속되는 주소**로 증명합니다.
@@ -41,7 +41,7 @@
 
 **국가기록원에서 한 일**
 
-- 기록관리 MCP·AI 업무 하네스 등 **공개 작품 22점**을 직접 설계·구축·운영 — 회귀 시험 **417/417**·**176/176** 통과, 외부 전송 **0 바이트**
+- 기록관리 MCP·AI 업무 하네스 등 **공개 작품 28점**을 직접 설계·구축·운영 — 회귀 시험 **417/417**·**176/176** 통과, 외부 전송 **0 바이트**
 - **금융정보분석원(KoFIU) 전 직원 특강** 「생성형 인공지능(AI) 활용 역량 강화」 기획·강의 — 120분 · 상시학습 2시간 · 2026-12-21
 - **공공AX 언컨퍼런스 2026** 발제 **UC137** — 「공무원이 만든 기록관리 MCP 3종 실전 운영기」 · 2026-12-18
 - **2026 비 마이 에이전트**(과기정통부·NIA 주최, 카카오 주관) 팀 「창기창기」 **접수번호 0381** · `archive-tools` 출품
@@ -70,7 +70,7 @@
 
 ---
 
-## 🖼️ 전시장 — 라이브 22점
+## 🖼️ 전시장 — 라이브 28점
 
 모든 이름을 누르면 지금 열리는 화면으로 갑니다. 수치는 각 저장소의 시험과 공개 화면에 적힌 값입니다.
 
@@ -100,6 +100,8 @@
 |---|---|---|
 | 06 | **[global-archive-research-monitor](https://global-archive.archives.ai.kr/)** — 유럽 47개국, 6,336만 건을 한 장에. | 6,336만 건 · 47 개국 · 3 인용 형식 |
 | 13 | **[kara-project](https://kara-project.archives.ai.kr/)** — 한국 기록 500만 페이지, 6년 계획. | 500만 페이지 · 15 메타 축 · 6년 로드맵 |
+| 23 | **[chosen-joseon-lecture](https://chosen-joseon-lecture.archives.ai.kr/)** — 같은 나라, 이름을 바꾸면 4,066건. | 488장 덱 · 106장 실연본 · 978 원문 링크 |
+| 24 | **[korea-records-paper-v20](https://korea-records-paper-v20.archives.ai.kr/)** — 수치 하나를 바꾸면, 연쇄를 추적한다. | 103쪽 논문 · 1,943 쿼리 · 재현 15/15 |
 
 ### AI 하네스
 
@@ -113,6 +115,9 @@
 |---|---|---|
 | 15 | **[council-hub](https://council-hub.archives.ai.kr/)** — 한 명의 답보다, 41명의 토론. | 41 에이전트 · 4 토론 모드 · 100 API |
 | 16 | **[openclaw-serverless](https://openclaw-serverless.archives.ai.kr/)** — AWS 서버리스 챗봇, 14단계면 끝. | 14 자동 단계 · 1 설정 파일 · ARM64 |
+| 25 | **[meeting-copilot](https://meeting-copilot.archives.ai.kr/)** — 상대가 말을 끝내기 전에, 답변이 준비된다. | 689 테스트 · 100% 질문 감지 · 21 ms |
+| 26 | **[discord-ai-assistant](https://discord-ai-assistant.archives.ai.kr/)** — 법령 조문까지 붙여 답하는 교육센터 비서. | 91+ MCP 도구 · 583 테스트 · v14.0 |
+| 27 | **[openclaw-framework](https://openclaw.archives.ai.kr/)** — 내 PC에서 도는 기록관리 에이전트 다섯. | 게이트웨이 :18789 · MCP 5 · 100 테스트 |
 
 ### 자동화 · 콘텐츠
 
@@ -123,6 +128,7 @@
 | 18 | **[schedule-video-maker](https://schedule-video-maker.archives.ai.kr/)** — 12개월 일정이 영상이 된다. | 12 월 항목 · 11 CLI 옵션 · 5 전환 |
 | 19 | **[design-studio](https://design-studio.archives.ai.kr/)** — PDF 한 장이 디자인이 된다. | 1,871 줄 · 29/29 검증 · 20 MB |
 | 20 | **[telegram-hwp-bot](https://telegram-hwp-bot.archives.ai.kr/)** — 회의는 텔레그램에서, 공문은 HWPX로. | 7 봇 명령 · HWPX · 127 줄 생성기 |
+| 28 | **[socialos](https://socialos.archives.ai.kr/)** — 전략에서 카드뉴스까지, 한 화면. | 14,331 줄 TS · 7 전략 도구 · 18 업적 |
 
 ### 개발 · 도구
 
@@ -142,7 +148,7 @@
 | 검색 채널 | **43 채널** | `korea-archive-mcp` — 국내 20 · 국외 21 · 자체 2 |
 | 외부 전송 | **0 바이트** | `kofiu-harness` 무전송 분석기 — 원문은 브라우저 밖으로 나가지 않음 |
 | 고문서 코퍼스 | **726 건 · 200편** | `archive-tools` 「고문서 한 장」 (빈칸 후보 373자리) |
-| 공개 작품 | **22 점** | 핵심 12 + Claude 웹세션 아카이브 10 — 2026-12-06 기준 |
+| 공개 작품 | **28 점** | 핵심 12 + Claude 웹세션 아카이브 16 — 2026-12-06 기준 |
 
 ---
 
@@ -181,7 +187,7 @@
 
 **Song Chang-gi** — Senior Researcher at the **National Archives of Korea** (Records Management Education Center, AI). I turn public records and regulations into AI systems that actually run.
 
-**22 live works, all open now** — the gallery is at **[changgi.archives.ai.kr](https://changgi.archives.ai.kr/#catalog)**. Highlights:
+**28 live works, all open now** — the gallery is at **[changgi.archives.ai.kr](https://changgi.archives.ai.kr/#catalog)**. Highlights:
 
 - **archive-tools** — 726 old Korean documents through 13 MCP tools, with evidence for 373 damaged gaps. [Live](https://archive-tools-web.archives.ai.kr/presentation/studio.html?tour=1)
 - **kofiu-harness** — **0 bytes** leave the browser; **417/417** regression tests. [Live](https://kofiu.archives.ai.kr/harness/)
@@ -194,5 +200,5 @@
 ---
 
 <div align="center">
-<sub>기록관리 × AI · 국가기록원 · 2026 · 22 live works</sub>
+<sub>기록관리 × AI · 국가기록원 · 2026 · 28 live works</sub>
 </div>
