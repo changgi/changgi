@@ -1,27 +1,73 @@
 <div align="center">
 
-# 송창기 · 기록관리 × AI
+# 송창기 · Changgi Song
 
-**공공의 기록을, 실제로 돌아가는 AI 시스템으로 만듭니다.**
+**국가기록원 공업연구사** — 기록관리 전문교육 기획·운영 (집합교육 · 인공지능 담당)
+**공공 기록관리 AI · MCP · AX 실무 개발자**
 
-[![국가기록원](https://img.shields.io/badge/국가기록원-기록관리교육센터_·_인공지능_담당-1f4e79?style=for-the-badge)](https://changgi.archives.ai.kr/)
+[![국가기록원](https://img.shields.io/badge/국가기록원-성남분원_기록관리교육센터-1f4e79?style=for-the-badge)](https://changgi.archives.ai.kr/)
 [![공업연구사](https://img.shields.io/badge/공업연구사-Senior_Researcher-2e7d32?style=for-the-badge)](https://changgi.archives.ai.kr/)
 [![라이브 서비스](https://img.shields.io/badge/지금_열리는_서비스-5종-b8860b?style=for-the-badge)](#-지금-열려-있는-다섯-서비스)
+[![공개 페이지](https://img.shields.io/badge/공개_페이지-22종-0a66c2?style=for-the-badge)](#-github-pages-모음)
 
-[**쇼케이스 · 이력서**](https://changgi.archives.ai.kr/) · [**플러그인 마켓플레이스**](https://korea-archive-marketplace.archives.ai.kr/) · [**GitHub Pages 모음**](#-github-pages-모음) · [**English**](#english)
+📍 성남, 대한민국 · 🎓 고려대학교 임베디드소프트웨어 석사 · 🧭 공공AX · 기록관리 MCP · 0바이트 하네스
+
+[**쇼케이스 · 이력서**](https://changgi.archives.ai.kr/) · [**archive-tools**](https://archive-tools-web.archives.ai.kr/) · [**korea-archive-mcp**](https://korea.archives.ai.kr/) · [**kofiu-harness**](https://kofiu.archives.ai.kr/harness/) · [**플러그인 마켓플레이스**](https://korea-archive-marketplace.archives.ai.kr/) · [**English**](#english)
 
 </div>
 
 ---
 
-## 💡 한 줄 소개
+## 👤 About
 
-> 국가기록원에서 기록관리 교육을 기획·운영하면서, **망분리된 공공기관 PC에서도 파일이 밖으로 나가지 않는 업무 하네스**, **한문을 모르는 사람도 1분 만에 읽는 고문서 체험실**, **기관 데이터를 AI 에이전트에 잇는 MCP 서버**를 만들어 운영합니다.
+공공 기록관리와 생성형 AI·MCP를 실무에 직접 연결해 **설계 · 구축 · 교육**까지 수행합니다. 국가기록원에서 기록관리 전문교육을 기획·운영하면서, 망분리된 공공기관 PC에서도 파일이 밖으로 나가지 않는 **0바이트 업무 하네스**, 한문을 모르는 사람도 1분 만에 읽는 **고문서 체험실**, 기관 데이터를 AI 에이전트에 잇는 **MCP 서버**를 직접 만들어 운영하고 있습니다.
+
 > 기획서가 아니라 **지금 접속되는 주소**로 증명합니다.
 
-- 🏛️ **국가기록원 기록관리교육센터** — 집합교육 담당(인공지능), 공업연구사
-- 🎓 前 한국저작권위원회 5급 · 고려대학교 임베디드소프트웨어 석사 · 군산대학교 컴퓨터정보공학·영어영문학
-- 🧭 관심사 — 기록관리 MCP, 고문서·한문 판독, 무전송(0바이트) 분석, 공공 AI 교육
+|  |  |
+|---|---|
+| **현재** | 국가기록원 기록관리교육센터 (성남분원) — 공업연구사 · 기록관리 전문교육 기획·운영 |
+| **전문 분야** | 공공 기록관리 AX · 기록관리 MCP · AI 업무 하네스(망분리·0바이트) · 고문서·한문 판독 |
+| **공개 자산** | 라이브 서비스 **5종** + 공개 페이지 **22종** — 전부 `*.archives.ai.kr` (2026-12-06 기준) |
+| **관심사** | RAG·검색, 정보공개·보존기간 판정 자동화, 공공기관 AI 교육 |
+
+---
+
+## 💼 Experience
+
+| 기간 | 소속 | 직위 · 역할 |
+|---|---|---|
+| **현재** | **국가기록원** · 성남분원 | **공업연구사** — 기록관리 전문교육 기획·운영 / 집합교육 담당(인공지능) |
+| 이전 | **한국저작권위원회** | **5급** |
+
+**국가기록원에서 한 일**
+
+- 기록관리 MCP·AI 업무 하네스 등 **공개 서비스 5종**을 직접 설계·구축·운영 — 회귀 시험 **417/417** · **176/176** 통과, 외부 전송 **0 바이트**
+- **금융정보분석원(KoFIU) 전 직원 특강** 「생성형 인공지능(AI) 활용 역량 강화」 기획·강의 (120분 · 상시학습 2시간 · 2026-12-21)
+- **공공AX 언컨퍼런스 2026** 발제 **UC137** — 기록관리 MCP 3종으로 공공 실무자의 AI 활용 나눔 (2026-12-18)
+- **2026 비 마이 에이전트**(과기정통부·NIA 주최, 카카오 주관) 팀 「창기창기」 **접수번호 0381** · `archive-tools` 출품
+
+---
+
+## 🎓 Education
+
+| 학위 | 학교 | 전공 |
+|---|---|---|
+| **석사** | **고려대학교** | 임베디드소프트웨어 |
+| **학사** | **군산대학교** | 컴퓨터정보공학 · 영어영문학 |
+
+---
+
+## 🧭 Core Skills
+
+![공공AX](https://img.shields.io/badge/공공AX-1f4e79?style=flat-square)
+![기록관리 MCP](https://img.shields.io/badge/기록관리_MCP-2e7d32?style=flat-square)
+![AI 업무 하네스](https://img.shields.io/badge/AI_업무_하네스-6a1b9a?style=flat-square)
+![RAG·검색](https://img.shields.io/badge/RAG·검색-00695c?style=flat-square)
+![정보공개·보존기간 판정 자동화](https://img.shields.io/badge/정보공개·보존기간_판정_자동화-8d6e63?style=flat-square)
+![공공기관 AI 교육](https://img.shields.io/badge/공공기관_AI_교육-b8860b?style=flat-square)
+
+`Python 3.10–3.13` · `TypeScript` · `Node.js` · `Next.js` · `React` · `MCP 서버` · `Claude Agent Skills` · `RAG` · `Supabase` · `Vercel` · `GitHub Actions` · `IIIF`
 
 ---
 
