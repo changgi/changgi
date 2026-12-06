@@ -12,6 +12,7 @@
 [![외부 전송](https://img.shields.io/badge/외부_전송-0_B-1f4e79?style=for-the-badge)](https://kofiu.archives.ai.kr/harness/#analyzer)
 [![통합검색](https://img.shields.io/badge/통합검색-43_채널-6a1b9a?style=for-the-badge)](https://korea.archives.ai.kr/)
 [![디자인 감사](https://img.shields.io/badge/디자인_17선-100.0_A+-b8860b?style=for-the-badge)](https://changgi.archives.ai.kr/#today)
+[![A4 1장 브리핑](https://img.shields.io/badge/A4_1장_브리핑-7곳-8d6e63?style=for-the-badge)](https://changgi.archives.ai.kr/#today)
 
 [**전시장 · 포트폴리오**](https://changgi.archives.ai.kr/) · [**archive-tools**](https://archive-tools-web.archives.ai.kr/presentation/studio.html?tour=1) · [**kofiu-harness**](https://kofiu.archives.ai.kr/harness/) · [**korea-archive-mcp**](https://korea.archives.ai.kr/) · [**마켓플레이스**](https://korea-archive-marketplace.archives.ai.kr/) · [English](#english)
 
@@ -44,6 +45,7 @@
 
 - 기록관리 MCP·AI 업무 하네스 등 **공개 작품 28점**을 직접 설계·구축·운영 — 회귀 시험 **417/417**·**176/176**·골든 **177/177** 통과, 외부 전송 **0 바이트**
 - 2026-12-06 밤, **FIU 특강 포털 8쪽**(42초 인트로 영상·설립 25주년 6대 지표·발표자/퀴즈/실습/FAQ)과 **신규 6종 KO/EN·원클릭 .zip**, 기록·공공 **5곳 A4 1장 결재용 브리핑**을 완성 — 모두 라이브 **100.0 A+**
+- 같은 밤 **고문서 체험실·전시관**에 「A4 1장 연구·체험 브리핑」, **기록관리 AI 마켓**에 「A4 1장 도입·절감 브리핑」을 더해 — 화면에서 1쪽 .doc을 바로 내려받는 서비스가 **7곳**이 됨 (KO/EN · UTF-8 BOM · 외부 전송 0 B)
 - **금융정보분석원(KoFIU) 전 직원 특강** 「생성형 인공지능(AI) 활용 역량 강화」 기획·강의 — 120분 · 상시학습 2시간 · 2026-12-21
 - **공공AX 언컨퍼런스 2026** 발제 **UC137** — 「공무원이 만든 기록관리 MCP 3종 실전 운영기」 · 2026-12-18
 - **2026 비 마이 에이전트**(과기정통부·NIA 주최, 카카오 주관) 팀 「창기창기」 **접수번호 0381** · `archive-tools` 출품
@@ -80,11 +82,11 @@
 
 | # | 작품 | 핵심 수치 |
 |---|---|---|
-| 01 | **[archive-tools](https://archive-tools-web.archives.ai.kr/presentation/studio.html?tour=1)** — 고문서 한 장, 1분이면 읽힌다. | 13 MCP 도구 · 726 문서 · 939 ms |
+| 01 | **[archive-tools](https://archive-tools-web.archives.ai.kr/presentation/studio.html?tour=1)** — 고문서 한 장, 1분이면 읽힌다. | 13 MCP 도구 · 726 문서 · 939 ms · A4 1장 브리핑 |
 | 04 | **[korea-archive-mcp](https://korea.archives.ai.kr/)** — 8개국 43채널, 한 문장으로. | 43 채널 · 8 개국 · 20 도구 · 골든 177/177 · 콘솔 CSV |
 | 08 | **[project-eun](https://project-eun.archives.ai.kr/)** — 20년 기관사가 스크롤이 되다. | 24 연혁 · 5 단계 · A4 연구 브리핑 |
 | 10 | **[archives-restore-kr](https://archives-restore-kr.archives.ai.kr/)** — 훼손된 기록, 복원 전에 진단한다. | 45 사례 · 8 발주 문서 · A4 보존 브리핑 · KO·EN |
-| 11 | **[korea-archive-marketplace](https://korea-archive-marketplace.archives.ai.kr/)** — 기록관리 AI, 한 번에 설치한다. | 1 플러그인 · 3 원격 MCP · 11 스킬 |
+| 11 | **[korea-archive-marketplace](https://korea-archive-marketplace.archives.ai.kr/)** — 기록관리 AI, 한 번에 설치한다. | 1 플러그인 · 3 원격 MCP · 11 스킬 · A4 도입·절감 브리핑 |
 | 14 | **[kamp-records-collab](https://kamp-records-collab.archives.ai.kr/)** — 50개 기록관, 한 화면에서 비교한다. | 50 기관 · 36 탭 · 27 AI 분석 |
 
 ### 공공 · 법령
@@ -152,7 +154,8 @@
 | 고문서 코퍼스 | **726 건 · 200편** | `archive-tools` 「고문서 한 장」 (빈칸 후보 373자리) |
 | 공개 작품 | **28 점** | 핵심 12 + Claude 웹세션 아카이브 16 — 2026-12-06 기준 |
 | 골든 시험 | **177 / 177** | `korea-archive-mcp` — WAF 차단을 코드 결함과 분리(0 ❌ · 0 ⛔) |
-| 디자인 감사 | **100.0 A+** | 「AI 디자인 17선」 — FIU 포털 8쪽 · 신규 6종 12화면 · 콘솔 |
+| 디자인 감사 | **100.0 A+** | 「AI 디자인 17선」 — FIU 포털 8쪽 · 신규 6종 12화면 · 콘솔 · 이 포트폴리오 |
+| 결재용 1쪽 브리핑 | **7곳** | 기록·공공 5곳 + 고문서·마켓 — 화면 값 그대로 Chromium A4 인쇄 **1쪽**, UTF-8 BOM, 외부 전송 **0 B** |
 
 ---
 
@@ -200,6 +203,7 @@
 - **Six web-session works** — lecture, SCI paper, meeting copilot, records assistant, agent gateway and social desk, each with a Korean/English switch and a one-click .zip. [Gallery](https://changgi.archives.ai.kr/#catalog)
 - **archive-bm-tools** — 10,084 statutory retention rows, **176/176** tests. [Live](https://archive-bm-tools-web.archives.ai.kr/promo/)
 - **korea-archive-marketplace** — a Claude plugin that installs the whole records stack. [Catalog](https://korea-archive-marketplace.archives.ai.kr/)
+- **One-page briefs** — seven services issue an A4 page from what is on screen: five records services for approval, plus the old-document studio/gallery (research brief) and the records AI marketplace (adoption and savings brief, 9,573 B KO / 9,194 B EN, one page). [Old document](https://archive-tools-web.archives.ai.kr/presentation/studio.html?tour=1) · [Marketplace](https://korea-archive-marketplace.archives.ai.kr/#savings)
 
 2026: Be My Agent entry **0381** with `archive-tools`; Vibe Coding Festa 2 works; Public AX Unconference talk **UC137**; KoFIU all-staff AI lecture.
 
