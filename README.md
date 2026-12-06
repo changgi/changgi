@@ -14,7 +14,11 @@
 [![디자인 감사](https://img.shields.io/badge/디자인_17선-100.0_A+-b8860b?style=for-the-badge)](https://changgi.archives.ai.kr/#today)
 [![A4 1장 브리핑](https://img.shields.io/badge/A4_1장_브리핑-7곳-8d6e63?style=for-the-badge)](https://changgi.archives.ai.kr/#today)
 
-[**전시장 · 포트폴리오**](https://changgi.archives.ai.kr/) · [**archive-tools**](https://archive-tools-web.archives.ai.kr/presentation/studio.html?tour=1) · [**kofiu-harness**](https://kofiu.archives.ai.kr/harness/) · [**korea-archive-mcp**](https://korea.archives.ai.kr/) · [**마켓플레이스**](https://korea-archive-marketplace.archives.ai.kr/) · [English](#english)
+[![소개 영상](https://img.shields.io/badge/소개_영상-44초_·_5장면-d32f2f?style=for-the-badge)](https://changgi.archives.ai.kr/#film)
+[![라이브 전수 검증](https://img.shields.io/badge/라이브_전수_검증-29_/_29_PASS-2e7d32?style=for-the-badge)](https://github.com/changgi/changgi-portfolio/tree/main/tools/ui-craft-harness)
+[![실전 하네스](https://img.shields.io/badge/실전_하네스-2대_·_SRT_자막-1f4e79?style=for-the-badge)](https://github.com/changgi/kofiu-ai-lecture-2026/tree/main/tools/cinema-kinetic-harness)
+
+[**44초 소개 영상**](https://changgi.archives.ai.kr/#film) · [**전시장 · 포트폴리오**](https://changgi.archives.ai.kr/) · [**archive-tools**](https://archive-tools-web.archives.ai.kr/presentation/studio.html?tour=1) · [**kofiu-harness**](https://kofiu.archives.ai.kr/harness/) · [**korea-archive-mcp**](https://korea.archives.ai.kr/) · [**마켓플레이스**](https://korea-archive-marketplace.archives.ai.kr/) · [English](#english)
 
 </div>
 
@@ -27,7 +31,9 @@
 | **현재** | **국가기록원** 기록관리교육센터 (성남분원) — 공업연구사 · 기록관리 전문교육 기획·운영 · 인공지능 담당 |
 | **전문** | 공공 기록관리 AX · 기록관리 MCP · 망분리 0바이트 업무 하네스 · 고문서·한문 판독 |
 | **학력** | 고려대학교 임베디드소프트웨어 **석사** · 군산대학교 컴퓨터정보공학·영어영문학 **학사** |
-| **공개 자산** | 라이브 작품 **28점** — 전부 `*.archives.ai.kr`에서 지금 열립니다 · 디자인 17선 감사 **100.0 A+** |
+| **공개 자산** | 라이브 작품 **28점** — 전부 `*.archives.ai.kr`에서 지금 열립니다 · 디자인 17선 감사 **100.0 A+** · 사이트 자신 + 28점 **29/29 라이브 전수 PASS** |
+| **실전 하네스** | **2대** — `cinema-kinetic-video` v2.1 (스토리보드 JSON → 시네마 영상 · `--export-srt` 자막) · `ui-craft-and-anti-slop` v1.1 (6항목 UI 감사기 · 29쪽 일괄 검증) |
+| **소개 영상** | **44.0초** 1280×720 — 히어로·필름 섹션에서 누를 때 재생 ([보기](https://changgi.archives.ai.kr/#film) · [파일](https://changgi.archives.ai.kr/assets/media/song-changgi-intro-2026.mp4)) |
 | **연락** | [warpies@gmail.com](mailto:warpies@gmail.com) · [GitHub](https://github.com/changgi) · [블로그](https://blog.naver.com/chgsong) |
 
 > 기획서가 아니라 **지금 접속되는 주소**로 증명합니다.
@@ -44,7 +50,8 @@
 **국가기록원에서 한 일**
 
 - 기록관리 MCP·AI 업무 하네스 등 **공개 작품 28점**을 직접 설계·구축·운영 — 회귀 시험 **417/417**·**176/176**·골든 **177/177** 통과, 외부 전송 **0 바이트**
-- 2026-12-06 밤, **FIU 특강 포털 8쪽**(42초 인트로 영상·설립 25주년 6대 지표·발표자/퀴즈/실습/FAQ)과 **신규 6종 KO/EN·원클릭 .zip**, 기록·공공 **5곳 A4 1장 결재용 브리핑**을 완성 — 모두 라이브 **100.0 A+**
+- 2026-12-06 밤, **44초 소개 영상**(1280×720 · 5장면)과 **실전 하네스 2대**(`cinema-kinetic-video` v2.1 · `ui-craft-and-anti-slop` v1.1)를 공개하고, 전시장 사이트 + 28점을 **29/29 라이브 전수 검증**(6항목 · 실패 0)
+- 같은 밤 **FIU 특강 포털 8쪽**(42초 인트로 영상·설립 25주년 6대 지표·발표자/퀴즈/실습/FAQ)과 **신규 6종 KO/EN·원클릭 .zip**, 기록·공공 **5곳 A4 1장 결재용 브리핑**을 완성 — 모두 라이브 **100.0 A+**
 - 같은 밤 **고문서 체험실·전시관**에 「A4 1장 연구·체험 브리핑」, **기록관리 AI 마켓**에 「A4 1장 도입·절감 브리핑」을 더해 — 화면에서 1쪽 .doc을 바로 내려받는 서비스가 **7곳**이 됨 (KO/EN · UTF-8 BOM · 외부 전송 0 B)
 - **금융정보분석원(KoFIU) 전 직원 특강** 「생성형 인공지능(AI) 활용 역량 강화」 기획·강의 — 120분 · 상시학습 2시간 · 2026-12-21
 - **공공AX 언컨퍼런스 2026** 발제 **UC137** — 「공무원이 만든 기록관리 MCP 3종 실전 운영기」 · 2026-12-18
@@ -143,6 +150,19 @@
 
 ---
 
+## 🧪 실전 하네스 2대
+
+전시장을 만든 도구도 함께 공개합니다. 두 하네스 모두 저장소에 들어 있고, 돌리면 판정이 표로 남습니다.
+
+| 하네스 | 무엇을 하나 | 지금 상태 |
+|---|---|---|
+| **[cinema-kinetic-video](https://github.com/changgi/kofiu-ai-lecture-2026/tree/main/tools/cinema-kinetic-harness)** — JSON 스토리보드 하나로 시네마 영상 | 연속 시네마 B-roll · 비트 스냅(±0.35s) · 4가지 필름 룩 · Pillow 한글 활자 · `--export-srt` 자막 · 사이드체인 BGM 덕킹 | **v2.1** · 16:9 1280×720 30fps · **44초 소개 영상** 제작에 사용 |
+| **[ui-craft-and-anti-slop](https://github.com/changgi/changgi-portfolio/tree/main/tools/ui-craft-harness)** — AI 슬롭·레이아웃 시프트·저대비를 잡는 UI 감사기 | 6항목 판정(HTTP 200 · h1 1개 · footer · viewport · prefers-reduced-motion · alt 없는 img 0개) · 주소 목록 일괄 검증 | **v1.1** · 사이트 + 전시장 **29/29 PASS** · 결함 픽스처 5/6 FAIL · 정상 6/6 PASS |
+
+같은 v2.1 키트가 `changgi/schedule-video-maker`(`skills/cinema-kinetic-video/`)에도 바이트 단위로 같게 들어 있습니다.
+
+---
+
 ## 📊 주요 수치
 
 | 지표 | 값 | 무엇을 센 것인가 |
@@ -155,6 +175,9 @@
 | 공개 작품 | **28 점** | 핵심 12 + Claude 웹세션 아카이브 16 — 2026-12-06 기준 |
 | 골든 시험 | **177 / 177** | `korea-archive-mcp` — WAF 차단을 코드 결함과 분리(0 ❌ · 0 ⛔) |
 | 디자인 감사 | **100.0 A+** | 「AI 디자인 17선」 — FIU 포털 8쪽 · 신규 6종 12화면 · 콘솔 · 이 포트폴리오 |
+| 라이브 전수 검증 | **29 / 29** | `ui-craft-and-anti-slop` 6항목 판정 — 사이트 자신 + 전시장 28점, 실패 **0** (2026-12-06 밤 재측정) |
+| 실전 하네스 | **2대** | `cinema-kinetic-video` **v2.1**(SRT 자막·비트 동기) · `ui-craft-and-anti-slop` **v1.1**(감사기 픽스처 5/6 FAIL · 정상 6/6 PASS) |
+| 소개 영상 | **44.0초** | 1280×720 H.264·AAC · 15.7 MB · 5장면 · 포스터 44 KB · GitHub Pages **Range 206** · 모달 열어도 가로 넘침 0px |
 | 결재용 1쪽 브리핑 | **7곳** | 기록·공공 5곳 + 고문서·마켓 — 화면 값 그대로 Chromium A4 인쇄 **1쪽**, UTF-8 BOM, 외부 전송 **0 B** |
 
 ---
@@ -194,8 +217,10 @@
 
 **Song Chang-gi** — Senior Researcher at the **National Archives of Korea** (Records Management Education Center, AI). I turn public records and regulations into AI systems that actually run.
 
-**28 live works, all open now** — the gallery is at **[changgi.archives.ai.kr](https://changgi.archives.ai.kr/#catalog)**. Highlights:
+**28 live works, all open now** — the gallery is at **[changgi.archives.ai.kr](https://changgi.archives.ai.kr/#catalog)**; the site plus all 28 pages pass a six-point live audit (**29/29**). Highlights:
 
+- **44-second intro film** — 1280×720, five scenes, playing from the hero and film sections (GitHub Pages Range **206**, poster 44 KB). [Watch](https://changgi.archives.ai.kr/#film)
+- **Two working harnesses** — **[cinema-kinetic-video](https://github.com/changgi/kofiu-ai-lecture-2026/tree/main/tools/cinema-kinetic-harness)** v2.1 turns a JSON storyboard into a cinematic explainer with beat-synced cuts and `--export-srt` captions (it built the intro film), and **[ui-craft-and-anti-slop](https://github.com/changgi/changgi-portfolio/tree/main/tools/ui-craft-harness)** v1.1 audits six UI rules across the whole gallery (**29/29** PASS; defect fixtures 5/6 FAIL, clean fixtures 6/6 PASS).
 - **archive-tools** — 726 old Korean documents through 13 MCP tools, with evidence for 373 damaged gaps. [Live](https://archive-tools-web.archives.ai.kr/presentation/studio.html?tour=1)
 - **kofiu-harness** — **0 bytes** leave the browser; **417/417** regression tests. [Live](https://kofiu.archives.ai.kr/harness/)
 - **korea-archive-mcp** — one Korean sentence searches **43 archives** in 8 countries, with a golden set at **177/177**. [Live](https://korea.archives.ai.kr/)
@@ -210,5 +235,5 @@
 ---
 
 <div align="center">
-<sub>기록관리 × AI · 국가기록원 · 2026 · 28 live works</sub>
+<sub>기록관리 × AI · 국가기록원 · 2026 · 28 live works · 29/29 audit PASS</sub>
 </div>
