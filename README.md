@@ -8,7 +8,7 @@
 [![공업연구사](https://img.shields.io/badge/공업연구사-Senior_Researcher-2e7d32?style=for-the-badge)](https://changgi.archives.ai.kr/)
 [![라이브 서비스](https://img.shields.io/badge/지금_열리는_서비스-5종-b8860b?style=for-the-badge)](#-지금-열려-있는-다섯-서비스)
 
-[**쇼케이스 · 이력서**](https://changgi.archives.ai.kr/) · [**플러그인 마켓플레이스**](https://changgi.github.io/korea-archive-marketplace/) · [**GitHub Pages 모음**](#-github-pages-모음) · [**English**](#english)
+[**쇼케이스 · 이력서**](https://changgi.archives.ai.kr/) · [**플러그인 마켓플레이스**](https://korea-archive-marketplace.archives.ai.kr/) · [**GitHub Pages 모음**](#-github-pages-모음) · [**English**](#english)
 
 </div>
 
@@ -31,11 +31,11 @@
 |---|---|---|---|---|
 | 1 | **기록관리 × AI 쇼케이스** | 이력서·포트폴리오·다섯 서비스 런처 | [changgi.archives.ai.kr](https://changgi.archives.ai.kr/) | — |
 | 2 | **archive-tools** — 고문서 한 장 · 1분 체험실 | 고문서 200편을 원격 MCP로 읽고, 훼손된 빈칸(□)까지 근거와 함께 추정 | [체험실](https://archive-tools-web.archives.ai.kr/) · [발표 허브](https://archive-tools-web.archives.ai.kr/presentation/) · [3D 전시관](https://archive-tools-web.archives.ai.kr/presentation/gallery-3d.html) | 13 도구 · 726 고문서 · 939 ms |
-| 3 | **kofiu-harness** — 0바이트 업무 하네스 | 망분리 PC에서 원문을 한 바이트도 내보내지 않고 개인정보 마스킹·이상거래 분석 | [하네스](https://kofiu.archives.ai.kr/harness/) · [강의 포털](https://changgi.github.io/kofiu-ai-lecture-2026/) | **417/417** 시험 · **0 바이트** 전송 |
+| 3 | **kofiu-harness** — 0바이트 업무 하네스 | 망분리 PC에서 원문을 한 바이트도 내보내지 않고 개인정보 마스킹·이상거래 분석 | [하네스](https://kofiu.archives.ai.kr/harness/) · [강의 포털](https://kofiu.archives.ai.kr/) | **417/417** 시험 · **0 바이트** 전송 |
 | 4 | **archive-bm-tools** — 기록물관리기준표 MCP | 법정 보존기간·위임 추적·연혁을 28개 법령에서 조회 | [웹](https://archive-bm-tools-web.archives.ai.kr/) · [1클릭 체험 3종](https://archive-bm-tools-web.archives.ai.kr/promo/#demo) | **176/176** 시험 · 10,084 행 |
 | 5 | **korea-archive-mcp** — 43채널 통합검색 | 전 세계 43개 문서고·채널을 한국어 한 문장으로 동시 검색 (미국·영국·프랑스·네덜란드·일본·호주·뉴질랜드·한국 + EU 집계 + 국제기구 3) | [통합검색](https://korea.archives.ai.kr/) · [43채널 상태판](https://korea-archive-mcp.vercel.app/channels) | **43 채널** · 20 도구 |
 
-> 🧩 다섯 서비스를 Claude에 한 번에 붙이는 카탈로그 — **[korea-archive-marketplace](https://changgi.github.io/korea-archive-marketplace/)** (검색 · 카테고리 필터 · 설치 명령 원클릭 복사)
+> 🧩 다섯 서비스를 Claude에 한 번에 붙이는 카탈로그 — **[korea-archive-marketplace](https://korea-archive-marketplace.archives.ai.kr/)** (검색 · 카테고리 필터 · 설치 명령 원클릭 복사)
 
 ---
 
@@ -60,7 +60,7 @@
 | 2026.12 | **2026 비 마이 에이전트** (과기정통부·NIA 주최, 카카오 주관) | 팀 「창기창기」 **접수번호 0381** · `archive-tools` 출품 (기획서 22쪽 · 5분 시연 영상 · 운영 엔드포인트) |
 | 2026.12 | **2026 바이브 코딩 페스타** | **2작품 접수** — ① 0B AI 업무 하네스(`fe_1c36641e`) ② 고문서 한 장(`fe_402744d1`) |
 | 2026.12.18 | **공공AX 언컨퍼런스 2026** 발제 | **UC137** — 기록관리 MCP 3종으로 공공 실무자의 AI 활용 나눔 · [발제 허브](https://uc261218.pubax.org) |
-| 2026.12.21 | **금융정보분석원(KoFIU) 전 직원 특강** | 「생성형 인공지능(AI) 활용 역량 강화」 120분 · 상시학습 2시간 · [강의 포털](https://changgi.github.io/kofiu-ai-lecture-2026/) |
+| 2026.12.21 | **금융정보분석원(KoFIU) 전 직원 특강** | 「생성형 인공지능(AI) 활용 역량 강화」 120분 · 상시학습 2시간 · [강의 포털](https://kofiu.archives.ai.kr/) |
 
 ---
 
@@ -80,11 +80,20 @@
 
 | 페이지 | 주소 |
 |---|---|
-| 플러그인 마켓플레이스 카탈로그 | https://changgi.github.io/korea-archive-marketplace/ |
-| korea-archive-mcp 소개 · 예제 15선 · 30곳 탐방 | https://changgi.github.io/korea-archive-mcp/ |
-| archive-tools 발표 허브 · 3D 전시관 | https://changgi.github.io/archive-tools/presentation/ |
-| archive-bm-tools 발표 · 체험 | https://changgi.github.io/archive-bm-tools/ |
-| KoFIU 특강 포털 | https://changgi.github.io/kofiu-ai-lecture-2026/ |
+| 기록관리 × AI 쇼케이스 (포트폴리오·이력서) | https://changgi.archives.ai.kr/ |
+| 플러그인 마켓플레이스 카탈로그 | https://korea-archive-marketplace.archives.ai.kr/ |
+| archive-tools 발표 허브 · 3D 전시관 | https://archive-tools-web.archives.ai.kr/presentation/ |
+| archive-bm-tools 발표 · 1클릭 체험 | https://archive-bm-tools-web.archives.ai.kr/ |
+| korea-archive-mcp 소개 · 43채널 상태판 | https://korea-archive-mcp-web.archives.ai.kr/ |
+| KoFIU 특강 포털 · 0바이트 하네스 | https://kofiu.archives.ai.kr/ |
+| 은평구시설관리공단 기관변천사 (project-eun) | https://project-eun.archives.ai.kr/ |
+| NARA-AI 국가기록물 지능형 검색 (nara-ai-project) | https://nara-ai-project.archives.ai.kr/ |
+| open.go.kr 원문정보 수집 시스템 | https://open-go-kr-archive.archives.ai.kr/ |
+| 기록유산 복원 아카이브 (archives-restore-kr) | https://archives-restore-kr.archives.ai.kr/ |
+| 글로벌 아카이브 연구 동향 모니터 | https://global-archive.archives.ai.kr/ |
+| insta-carousel — 발굴조사 → 카드뉴스 | https://insta-carousel-skill.archives.ai.kr/ |
+
+> 모든 주소는 `archives.ai.kr` 하위 도메인이며 HTTPS 강제(HTTP→HTTPS 301)입니다.
 
 ---
 
@@ -104,7 +113,7 @@
 - **kofiu-harness** — an air-gapped work harness: **0 bytes** of source text ever leave the browser, **417/417** regression tests. [Live](https://kofiu.archives.ai.kr/harness/)
 - **archive-bm-tools** — retention schedules and legal-basis tracking from 28 statutes, **176/176** tests, 10,084 rows. [Live](https://archive-bm-tools-web.archives.ai.kr/)
 - **korea-archive-mcp** — one Korean sentence searches **43 archives** across 8 countries, the EU aggregator and three international bodies. [Live](https://korea.archives.ai.kr/)
-- **korea-archive-marketplace** — a Claude plugin marketplace and catalog for all of the above. [Catalog](https://changgi.github.io/korea-archive-marketplace/)
+- **korea-archive-marketplace** — a Claude plugin marketplace and catalog for all of the above. [Catalog](https://korea-archive-marketplace.archives.ai.kr/)
 
 2026: Be My Agent (MSIT·NIA·Kakao) entry **0381** with `archive-tools`; Vibe Coding Festa 2 works; Public AX Unconference talk **UC137**; KoFIU all-staff AI lecture.
 
