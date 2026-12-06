@@ -2,7 +2,7 @@
 
 # 송창기 · Changgi Song
 
-**국가기록원 공업연구사** — 기록관리 전문교육 기획·운영 (집합교육 · 인공지능 담당)
+**국가기록원 공업연구사** — 기록관리 전문교육 기획·운영 (집합교육 · 인공지능 담당)<br>
 **공공 기록관리 AI · MCP · AX 실무 개발자**
 
 [![국가기록원](https://img.shields.io/badge/국가기록원-성남분원_기록관리교육센터-1f4e79?style=for-the-badge)](https://changgi.archives.ai.kr/)
