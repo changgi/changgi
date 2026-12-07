@@ -11,6 +11,7 @@
 [![회귀 시험](https://img.shields.io/badge/회귀_시험-417_/_417-2e7d32?style=for-the-badge)](https://kofiu.archives.ai.kr/harness/)
 [![외부 전송](https://img.shields.io/badge/외부_전송-0_B-1f4e79?style=for-the-badge)](https://kofiu.archives.ai.kr/harness/#analyzer)
 [![통합검색](https://img.shields.io/badge/통합검색-43_채널-6a1b9a?style=for-the-badge)](https://korea.archives.ai.kr/)
+[![에이전트 웹](https://img.shields.io/badge/에이전트_웹-라이브_35_/_35-1f6feb?style=for-the-badge)](https://korea-archive-mcp.vercel.app/agentic-web)
 [![디자인 감사](https://img.shields.io/badge/디자인_17선-100.0_A+-b8860b?style=for-the-badge)](https://changgi.archives.ai.kr/#today)
 [![A4 1장 브리핑](https://img.shields.io/badge/A4_1장_브리핑-7곳-8d6e63?style=for-the-badge)](https://changgi.archives.ai.kr/#today)
 
@@ -52,9 +53,11 @@
 
 **국가기록원에서 한 일**
 
+- **2026-12-07 오후**, `korea-archive-mcp`에 **Open Agentic Web 계층**을 올려 8개국 **43채널**을 에이전트가 묻는 사이트로 공개했습니다 — `librarian`(43채널 실검색)+`registrar`(`judge_rights` 재이용 등급) **2에이전트**, 사이트 도구 **5종**, 공개 규격 **17경로**, **라이브 35/35**. 같은 시간 Jira·Confluence용 Forge 앱 **Retention Keeper**(4팩 **51규칙**·테스트 **83건**·`@forge/kvs` 원장·SHA-256 브리프)를 구축하고, `korea-archive-mcp`(MIT)로 **Cloudflare Project Alexandria** 크레딧을 제출(15:39)했으며, OMNI TOKYO 프레스킷(영·국문 6쪽)·《그 빛나는 기록》 **9분 53초 1080p 출품판**·「AI 불씨」 **2분 52초** 완성판을 렌더했습니다
+
 - **2026-12-07 낮**, KoFIU 특강 포털 `#intro`에 삼국지 V 「화룡진군」 **102 BPM 다운비트 1분 54초 개조식 영상**(14장·1920×1080·자막 16큐)을 세 번째 탭으로 올리고, `nextsast` 크래시 세 갈래를 고쳐 **pytest 1,031 통과**(5 skip·0 실패), 논문 v20 `./verify.sh` **15 PASS / 0 FAIL**(투고 부속 8종·재현 저장소 14파일)을 확인했습니다. 같은 시간 `EduZoom v3.1.1`이 `QStandardPaths`·UTF-8 원자적 저장으로 한글 경로 문제를 고쳤고(검사 16/16), `semi-dashboard`의 CBOE 옵션 API 3종이 **200**으로 돌아왔습니다
 - **2026-12-07**, **「2026 회고 티켓 롤」**(홀로그램 티켓 12장·끌어서 찢기·KO/EN·`.json` 백업)을 공개하고, `korea-archive-mcp` 이슈 **#532**를 닫아 골든 **180/180**(오류 0), 법령 챗봇 **v11.1**에 키 없이 답하는 **57개 조문(305개 항)** 코퍼스를 넣었습니다. 같은 날 **KoFIU 12화면**·기록관리 데모 **10쪽**·마켓·카드뉴스 **7/7**이 `ui-craft v1.2.1` strict **100.0 A+**
-- 기록관리 MCP·AI 업무 하네스 등 **공개 작품 28점**을 직접 설계·구축·운영 — 회귀 시험 **417/417**·**176/176**·골든 **180/180** 통과, 외부 전송 **0 바이트**
+- 기록관리 MCP·AI 업무 하네스 등 **공개 작품 28점**을 직접 설계·구축·운영 — 회귀 시험 **417/417**·**176/176**·골든 **181/181** 통과, 외부 전송 **0 바이트**
 - 2026-12-06 밤, **44초 소개 영상**(1280×720 · 5장면)과 **실전 하네스 2대**(`cinema-kinetic-video` v2.1 · `ui-craft-and-anti-slop` v1.1)를 공개하고, 전시장 사이트 + 28점을 **29/29 라이브 전수 검증**(6항목 · 실패 0)
 - 같은 밤 **FIU 특강 포털 8쪽**(42초 인트로 영상·설립 25주년 6대 지표·발표자/퀴즈/실습/FAQ)과 **신규 6종 KO/EN·원클릭 .zip**, 기록·공공 **5곳 A4 1장 결재용 브리핑**을 완성 — 모두 라이브 **100.0 A+**
 - 같은 밤 **고문서 체험실·전시관**에 「A4 1장 연구·체험 브리핑」, **기록관리 AI 마켓**에 「A4 1장 도입·절감 브리핑」을 더해 — 화면에서 1쪽 .doc을 바로 내려받는 서비스가 **7곳**이 됨 (KO/EN · UTF-8 BOM · 외부 전송 0 B)
@@ -97,7 +100,7 @@
 | # | 작품 | 핵심 수치 |
 |---|---|---|
 | 01 | **[archive-tools](https://archive-tools-web.archives.ai.kr/presentation/studio.html?tour=1)** — 고문서 한 장, 1분이면 읽힌다. | 13 MCP 도구 · 726 문서 · 939 ms · A4 1장 브리핑 |
-| 04 | **[korea-archive-mcp](https://korea.archives.ai.kr/)** — 8개국 43채널, 한 문장으로. | 43 채널 · 8 개국 · 20 도구 · 골든 180/180 · 콘솔 CSV |
+| 04 | **[korea-archive-mcp](https://korea.archives.ai.kr/)** — 8개국 43채널, 한 문장으로. | 43 채널 · 8 개국 · 20 도구 · 골든 181/181 · [에이전트 웹 35/35](https://korea-archive-mcp.vercel.app/agentic-web) |
 | 08 | **[project-eun](https://project-eun.archives.ai.kr/)** — 20년 기관사가 스크롤이 되다. | 24 연혁 · 5 단계 · A4 연구 브리핑 |
 | 10 | **[archives-restore-kr](https://archives-restore-kr.archives.ai.kr/)** — 훼손된 기록, 복원 전에 진단한다. | 45 사례 · 8 발주 문서 · A4 보존 브리핑 · KO·EN |
 | 11 | **[korea-archive-marketplace](https://korea-archive-marketplace.archives.ai.kr/)** — 기록관리 AI, 한 번에 설치한다. | 1 플러그인 · 3 원격 MCP · 11 스킬 · A4 도입·절감 브리핑 |
@@ -182,7 +185,7 @@
 | 외부 전송 | **0 바이트** | `kofiu-harness` 무전송 분석기 — 원문은 브라우저 밖으로 나가지 않음 |
 | 고문서 코퍼스 | **726 건 · 200편** | `archive-tools` 「고문서 한 장」 (빈칸 후보 373자리) |
 | 공개 작품 | **28 점** | 핵심 12 + Claude 웹세션 아카이브 16 — 2026-12-07 재확인 |
-| 골든 시험 | **180 / 180** | `korea-archive-mcp` — 기관 지연과 코드 결함을 구분(0 오류 · 0 경고 · 열린 이슈 0, 2026-12-07) |
+| 골든 시험 | **181 / 181** | `korea-archive-mcp` — 기관 지연과 코드 결함을 구분하고 Open Agentic Web 계층을 포함(0 오류 · 0 경고, 2026-12-07) |
 | 무키 법령 답변 | **57 조문 · 305 항** | `archives-law-chatbot` v11.1 — 외부 API 키 없이 54~93ms, pytest **238** 통과 |
 | 화면 품질 | **12 · 10 · 7** | KoFIU 포털 12화면 · 기록관리 데모 10쪽 · 마켓·카드뉴스 7/7 — `ui-craft v1.2.1` strict **100.0 A+** |
 | 디자인 감사 | **100.0 A+** | 「AI 디자인 17선」 — FIU 포털 8쪽 · 신규 6종 12화면 · 콘솔 · 이 포트폴리오 |
@@ -211,6 +214,7 @@
 | 기간 | 활동 | 결과 |
 |---|---|---|
 | 2026.12 | **2026 비 마이 에이전트** (과기정통부·NIA 주최, 카카오 주관) | 팀 「창기창기」 **접수번호 0381** · `archive-tools` 출품 (기획서 22쪽 · 5분 시연 영상 · 운영 엔드포인트) |
+| 2026.12.07 오후 | **Open Agentic Web · Retention Keeper · 크레딧 · 출품판** | `korea-archive-mcp` **43채널 2에이전트 라이브 35/35**([에이전트 웹](https://korea-archive-mcp.vercel.app/agentic-web)) · Codegeist **Retention Keeper**(4팩 51규칙·테스트 83) · **Cloudflare Project Alexandria** 제출(15:39) · OMNI 프레스킷 6쪽×2 · 《그 빛나는 기록》 **9분 53초** · 「AI 불씨」 **2분 52초** |
 | 2026.12.07 | **2026 회고 티켓 롤** · 골든 180 · 무키 법령 챗봇 | [회고 페이지](https://changgi.archives.ai.kr/retro-2026.html) 100.0 A+ · `korea-archive-mcp` #532 종료 → **180/180** · `archives-law-chatbot` v11.1 **57조문** · KoFIU 12화면·데모 10쪽·마켓 7/7 **100.0 A+** |
 | 2026.12.07 낮 | **화룡진군 1분 54초** · nextsast **1,031 테스트** · 논문 **15/15 재현** | KoFIU 포털 #intro 세 번째 탭(14장·자막 16큐) · `nextsast` 크래시 3건 수정 → pytest **1,031 passed** · `korea-records-paper-v20` `./verify.sh` **15 PASS / 0 FAIL** · `eduzoom` v3.1.1 검사 16/16 · `semi-dashboard` CBOE 옵션 API 3종 **200** |
 | 2026.12 | **2026 바이브 코딩 페스타** | **2작품 접수** — ① 0B AI 업무 하네스(`fe_1c36641e`) ② 고문서 한 장(`fe_402744d1`) |
@@ -251,7 +255,8 @@
 - **Books** — five titles in ten volumes (582 pages): *The Secret Diaries of Old Joseon*, *The Zero-Leak AI Playbook*, *Solo Ship*, *Air-Gapped Finance* and *MCP in the Real World*. Every volume passes epubcheck 5.4.0 with zero errors and warnings, carries eight plates, and is built to KDP and Apple Books spec (1600×2560 covers). [Covers and page counts](https://changgi.archives.ai.kr/#books)
 - **archive-tools** — 726 old Korean documents through 13 MCP tools, with evidence for 373 damaged gaps. [Live](https://archive-tools-web.archives.ai.kr/presentation/studio.html?tour=1)
 - **kofiu-harness** — **0 bytes** leave the browser; **417/417** regression tests. [Live](https://kofiu.archives.ai.kr/harness/)
-- **korea-archive-mcp** — one Korean sentence searches **43 archives** in 8 countries, with a golden set at **180/180** (no open issue). [Live](https://korea.archives.ai.kr/)
+- **korea-archive-mcp** — one Korean sentence searches **43 archives** in 8 countries, with a golden set at **181/181**. Its **Open Agentic Web** layer lets any agent ask the archive directly: two agents, five site tools, seventeen public spec paths, live **35/35**. [Agentic site](https://korea-archive-mcp.vercel.app/agentic-web)
+- **Retention Keeper** — a Forge app for Jira and Confluence that judges retention and disposal against statutory packs (four packs, **51 rules**, **83 tests**), keeps an append-only audit ledger in `@forge/kvs` and hashes each brief over its canonical facts. Built for Codegeist 2026; deployment remains.
 - **2026 ticket roll** — twelve holographic tickets for the months of 2026, torn by dragging, with a Korean/English switch and `.json` backup of the notes. **100.0 A+**. [Open](https://changgi.archives.ai.kr/retro-2026.html)
 - **Law chatbot v11.1** — **57 current articles (305 paragraphs)** built in, answering in 54–93 ms with no API key. [Live](https://archives-law-chatbot.onrender.com/)
 - **FIU lecture portal** — eight pages (home, harness, prompts, Blender, presenter, quiz, practice, FAQ), a 42-second intro film and six figures for the unit's 25th year, all at **100.0 A+**. [Live](https://kofiu.archives.ai.kr/)
