@@ -32,7 +32,7 @@
 | **현재** | **국가기록원** 기록관리교육센터 (성남분원) — 공업연구사 · 기록관리 전문교육 기획·운영 · 인공지능 담당 |
 | **전문** | 공공 기록관리 AX · 기록관리 MCP · 망분리 0바이트 업무 하네스 · 고문서·한문 판독 |
 | **학력** | 고려대학교 임베디드소프트웨어 **석사** · 군산대학교 컴퓨터정보공학·영어영문학 **학사** |
-| **공개 자산** | 라이브 작품 **28점** — 전부 `*.archives.ai.kr`에서 지금 열립니다 · 디자인 17선 감사 **100.0 A+** · 사이트 자신 + 28점 **29/29 라이브 전수 PASS** · [2026 회고 티켓 롤](https://changgi.archives.ai.kr/retro-2026.html) **100.0 A+** |
+| **공개 자산** | 라이브 **28점** · 디자인 17선 **100.0 A+** · **29/29** 라이브 PASS · [2026 회고 티켓](https://changgi.archives.ai.kr/retro-2026.html) **100.0 A+** |
 | **실전 하네스** | **2대** — `cinema-kinetic-video` v2.1 (스토리보드 JSON → 시네마 영상 · `--export-srt` 자막) · `ui-craft-and-anti-slop` v1.2.1 (core 6 + extended 9 · 전시장 28곳 **100.0 A+**) |
 | **소개 영상** | **44.0초** 1280×720 — 히어로·필름 섹션에서 누를 때 재생 ([보기](https://changgi.archives.ai.kr/#film) · [파일](https://changgi.archives.ai.kr/assets/media/song-changgi-intro-2026.mp4)) |
 | **연락** | [warpies@gmail.com](mailto:warpies@gmail.com) · [GitHub](https://github.com/changgi) · [블로그](https://blog.naver.com/chgsong) |
