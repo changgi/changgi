@@ -7,7 +7,7 @@
 국가기록원 기록관리교육센터 · **공업연구사** (인공지능 담당)<br>
 공공 기록관리 × MCP × 망분리 AI 업무 하네스 — 설계 · 구축 · 교육
 
-[![라이브 작품](https://img.shields.io/badge/LIVE-28개의_작품-b8860b?style=for-the-badge)](https://changgi.archives.ai.kr/#catalog)
+[![라이브 작품](https://img.shields.io/badge/LIVE-226개의_작품-b8860b?style=for-the-badge)](https://changgi.archives.ai.kr/#catalog)
 [![회귀 시험](https://img.shields.io/badge/회귀_시험-417_/_417-2e7d32?style=for-the-badge)](https://kofiu.archives.ai.kr/harness/)
 [![외부 전송](https://img.shields.io/badge/외부_전송-0_B-1f4e79?style=for-the-badge)](https://kofiu.archives.ai.kr/harness/#analyzer)
 [![통합검색](https://img.shields.io/badge/통합검색-43_채널-6a1b9a?style=for-the-badge)](https://korea.archives.ai.kr/)
@@ -85,7 +85,7 @@
 | **2021** | 26개 중앙행정기관 **6,272철** 시청각기록물 분석 · 40개 기관 전자기록물 포맷변환 관리 · 폐쇄망 기관 포렌식 이관도구 기술지원, 7개 기관 **1,025권** 이관 · **NIA 우수상** |
 | **2020** | 101개 기관 **270만 건** 전자기록물 이관 기술지원 · 폐쇄망 기관 포렌식 이관 지원 |
 
-> 이력서 A4 1쪽 · 경력기술서 A4 4쪽 · .doc(국·영문) — [changgi.archives.ai.kr/#gallery](https://changgi.archives.ai.kr/#gallery)
+> 이력서 A4 1쪽 · 경력기술서 A4 5쪽 · .doc(국·영문) — [changgi.archives.ai.kr/#gallery](https://changgi.archives.ai.kr/#gallery)
 
 **국가기록원에서 한 일**
 
@@ -144,9 +144,9 @@
 
 ---
 
-## 🖼️ 전시장 — 라이브 28점
+## 🖼️ 전시장 — 라이브 226점
 
-모든 이름을 누르면 지금 열리는 화면으로 갑니다. 수치는 각 저장소의 시험과 공개 화면에 적힌 값입니다.
+전체 **226점**은 [포트폴리오 전시장](https://changgi.archives.ai.kr/#catalog)과 [`hub/catalog.json`](https://changgi.archives.ai.kr/hub/catalog.json)에 있고, 아래는 그중 대표 28점입니다. 모든 이름을 누르면 지금 열리는 화면으로 갑니다. 수치는 각 저장소의 시험과 공개 화면에 적힌 값입니다.
 
 > 전시장 밖의 새 페이지 — **[2026 회고 티켓 롤](https://changgi.archives.ai.kr/retro-2026.html)**: 2026년 열두 달을 홀로그램 티켓 12장으로 세우고, 끌어서 찢어 넘깁니다. KO/EN 전환·회고 `.json` 백업, `ui-craft v1.2.1` strict **100.0 A+**.
 
@@ -239,7 +239,9 @@
 | 검색 채널 | **43 채널** | `korea-archive-mcp` — 국내 20 · 국외 21 · 자체 2 |
 | 외부 전송 | **0 바이트** | `kofiu-harness` 무전송 분석기 — 원문은 브라우저 밖으로 나가지 않음 |
 | 고문서 코퍼스 | **726 건 · 200편** | `archive-tools` 「고문서 한 장」 (빈칸 후보 373자리) |
-| 공개 작품 | **28 점** | 핵심 12 + Claude 웹세션 아카이브 16 — 2026-12-07 재확인 |
+| 공개 작품 | **226 점** | 5개 제품군(G1~G5) · 226개 주소 전수 HTTP 200 — 2026-12-15 실측 |
+| MS Learn | **3,118 배지 · 831 트로피 · 3,949 성취 · 4,824,775 XP · 수준 20** | 공개 프로필 실측 2026-12-15 18:20 ([프로필](https://learn.microsoft.com/ko-kr/users/changgisong-2033/)) · 211회차 |
+| 문서 AI | **999 total · 996 passed · 0 failed** | `doc-ai-rag-ops` pytest 132파일 · KORIE 704/1785(0.3944) · 범위 밖 질문 20/20 기권 — [제품 소개](https://changgi.archives.ai.kr/doc-ai-rag-ops/) |
 | 골든 시험 | **181 / 181** | `korea-archive-mcp` — 기관 지연과 코드 결함을 구분하고 Open Agentic Web 계층을 포함(0 오류 · 0 경고, 2026-12-07) |
 | 무키 법령 답변 | **57 조문 · 305 항** | `archives-law-chatbot` v11.1 — 외부 API 키 없이 54~93ms, pytest **238** 통과 |
 | 화면 품질 | **12 · 10 · 7** | KoFIU 포털 12화면 · 기록관리 데모 10쪽 · 마켓·카드뉴스 7/7 — `ui-craft v1.2.1` strict **100.0 A+** |
@@ -283,17 +285,21 @@
 - **블로그 「그 빛나는 기록」** — [blog.naver.com/chgsong](https://blog.naver.com/chgsong)
 - **Instagram** — [@changgi2021](https://www.instagram.com/changgi2021/) · **Threads** — [@changgisong](https://www.threads.com/@changgisong)
 
-### 📚 저서 — 5종 · 한·영 10권 (2026.12.05–06 · 합계 582쪽)
+### 📚 저서 — 9종 · 15권 (2026.12.15 · 합계 1,368쪽)
 
 | # | 제목 | 분야 | 쪽수 (한 / 영) | 구성 · 실측 |
 |---|---|---|---|---|
-| 1 | **『AI, 300년 전의 일기를 펼치다』**<br>*The Secret Diaries of Old Joseon* | 역사 교양 · 고문서 | 95 / 122 | 5부 20장 · 문서 카드 46 · 삽화 8 |
-| 2 | **『내 책상 위 조용한 천재 비서』**<br>*The Zero-Leak AI Playbook* | 공공 AI 실무 | 68 / 77 | 4부 16장 · 회귀 417/417 · 삽화 8 |
-| 3 | **『혼자서 28개 서비스를 만들었다』**<br>*Solo Ship* | 1인 개발 · 실전 | 38 / 40 | 10장 · 라이브 28점 · 서버비 $0 · 삽화 8 |
-| 4 | **『108만 건의 의심거래, AI로 30분』**<br>*Air-Gapped Finance* | 금융 · 컴플라이언스 | 33 / 37 | 10장 · R1–R13 · 63조문 · 삽화 8 |
-| 5 | **『43개 국가 기록을 내 AI 비서에게 연결하는 법』**<br>*MCP in the Real World* | MCP · 공공 아카이브 | 36 / 36 | 10장 · 43채널 · 13도구 · 삽화 8 |
+| 1 | **『AI, 300년 전의 일기를 펼치다』**<br>*The Secret Diaries of Old Joseon* | 역사 교양 · 고문서 | 132 / 144 | 5부 20장 · 문서 카드 46 · 삽화 8 |
+| 2 | **『내 책상 위 조용한 천재 비서』**<br>*The Zero-Leak AI Playbook* | 공공 AI 실무 | 96 / 110 | 4부 16장 · 회귀 417/417 · 삽화 8 |
+| 3 | **『혼자서 28개 서비스를 만들었다』**<br>*Solo Ship* | 1인 개발 · 실전 | 76 / 58 | 10장 · 라이브 28점 · 서버비 $0 · 삽화 8 |
+| 4 | **『108만 건의 의심거래, AI로 30분』**<br>*Air-Gapped Finance* | 금융 · 컴플라이언스 | 84 / 56 | 10장 · R1–R13 · 63조문 · 삽화 8 |
+| 5 | **『43개 국가 기록을 내 AI 비서에게 연결하는 법』**<br>*MCP in the Real World* | MCP · 공공 아카이브 | 74 / 54 | 10장 · 43채널 · 13도구 · 삽화 8 |
+| 6 | **『계절이 남긴 흔적』**<br>*What the Season Left Behind* | 문학 · 시집 | 83 / 84 | 압화 표본·시 23편 · 비매품 한정판 |
+| 7 | **『말하는 대로 만들어진다: 바이브 코딩』** | 바이브 코딩 · 실무 | 133 / — | A5 · 5부 15장 · **12.15 압화 에디션** |
+| 8 | **『이름 없는 기록들의 안부』** | 문학 · 기록 서사 | 61 / — | A5 · 서문+다섯 편 · **12.15 압화 에디션** |
+| 9 | **『공공금융 온프레미스 AI와 전자문서 지능화 실무』** | 공공금융 · 발주 실무 | 123 / — | 신국판 152×225 · 4부 12장·부록 2 · **12.15 압화 에디션** |
 
-전 10권 **epubcheck 5.4.0 오류·경고 0**, 권당 삽화 **8점**, Amazon KDP·애플 북스 규격(표지 1600×2560 · EPUB 3.0 · Kindle Create DOCX). 표지와 실측 쪽수는 [포트폴리오 저서 섹션](https://changgi.archives.ai.kr/#books)에 있습니다. ISBN은 발급 전이며 어느 스토어에도 등록하지 않았습니다.
+전 15권 **epubcheck 5.4.0 오류·경고 0**(12.15 신간 3종은 부크크 제작 게이트도 PASS), Amazon KDP·애플 북스 규격(표지 1600×2560 · EPUB 3.0 · Kindle Create DOCX). 부크크 종이책 5권 판매 중, Amazon KDP 영문 4권 Live — ISBN 발급 전. 표지와 실측 쪽수는 [포트폴리오 저서 섹션](https://changgi.archives.ai.kr/#books)에 있습니다. 12.15 신간 3종은 부크크 등록 준비 단계입니다.
 
 ---
 
@@ -301,13 +307,13 @@
 
 **Song Chang-gi** — Senior Researcher at the **National Archives of Korea** (Records Management Education Center, AI). I turn public records and regulations into AI systems that actually run.
 
-**28 live works, all open now** — the gallery is at **[changgi.archives.ai.kr](https://changgi.archives.ai.kr/#catalog)**; the site plus all 28 pages pass a six-point live audit (**29/29**). Highlights:
+**226 live works, all open now** — the gallery is at **[changgi.archives.ai.kr](https://changgi.archives.ai.kr/#catalog)** (full machine list in [`hub/catalog.json`](https://changgi.archives.ai.kr/hub/catalog.json)). Highlights:
 
 - **44-second intro film** — 1280×720, five scenes, playing from the hero and film sections (GitHub Pages Range **206**, poster 44 KB). [Watch](https://changgi.archives.ai.kr/#film)
 - **“Huolong Jinjun” cut, 1 min 54 s** — 1920×1080, fourteen cards of short lines turning on the 102 BPM downbeat, a 16-cue .srt and a poster, as the third tab of the KoFIU lecture portal’s intro. [Watch](https://kofiu.archives.ai.kr/#intro)
 - **Tests that ran today** — `nextsast` passes **1,031** pytest cases (5 skipped, 0 failed); paper v20 reproduces **15/15** canonical figures through `./verify.sh`, with all eight submission supplements resolved to real files.
 - **Two working harnesses** — **[cinema-kinetic-video](https://github.com/changgi/kofiu-ai-lecture-2026/tree/main/tools/cinema-kinetic-harness)** v2.1 turns a JSON storyboard into a cinematic explainer with beat-synced cuts and `--export-srt` captions (it built the intro film), and **[ui-craft-and-anti-slop](https://github.com/changgi/changgi-portfolio/tree/main/tools/ui-craft-harness)** v1.1 audits six UI rules across the whole gallery (**29/29** PASS; defect fixtures 5/6 FAIL, clean fixtures 6/6 PASS).
-- **Books** — five titles in ten volumes (582 pages): *The Secret Diaries of Old Joseon*, *The Zero-Leak AI Playbook*, *Solo Ship*, *Air-Gapped Finance* and *MCP in the Real World*. Every volume passes epubcheck 5.4.0 with zero errors and warnings, carries eight plates, and is built to KDP and Apple Books spec (1600×2560 covers). [Covers and page counts](https://changgi.archives.ai.kr/#books)
+- **Books** — nine titles in fifteen volumes (1,368 pages): *The Secret Diaries of Old Joseon*, *The Zero-Leak AI Playbook*, *Solo Ship*, *Air-Gapped Finance*, *MCP in the Real World*, the poetry collection *What the Season Left Behind*, and three pressed-leaf editions finished on 15 December 2026 (*It Gets Built as You Say It*, *How the Nameless Records Are*, *On-Premise AI and Intelligent Documents in Public Finance*). Every volume passes epubcheck 5.4.0 with zero errors and warnings, carries eight plates, and is built to KDP and Apple Books spec (1600×2560 covers). [Covers and page counts](https://changgi.archives.ai.kr/#books)
 - **archive-tools** — 726 old Korean documents through 13 MCP tools, with evidence for 373 damaged gaps. [Live](https://archive-tools-web.archives.ai.kr/presentation/studio.html?tour=1)
 - **kofiu-harness** — **0 bytes** leave the browser; **417/417** regression tests. [Live](https://kofiu.archives.ai.kr/harness/)
 - **korea-archive-mcp** — one Korean sentence searches **43 archives** in 8 countries, with a golden set at **181/181**. Its **Open Agentic Web** layer lets any agent ask the archive directly: two agents, five site tools, seventeen public spec paths, live **35/35**. [Agentic site](https://korea-archive-mcp.vercel.app/agentic-web)
@@ -325,5 +331,5 @@
 ---
 
 <div align="center">
-<sub>기록관리 × AI · 국가기록원 · 2026 · 28 live works · 29/29 audit PASS</sub>
+<sub>기록관리 × AI · 국가기록원 · 2026 · 226 live works · ui-craft 100.0 A+</sub>
 </div>
