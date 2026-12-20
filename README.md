@@ -11,6 +11,8 @@
 [![회귀 시험](https://img.shields.io/badge/회귀_시험-417_/_417-2e7d32?style=for-the-badge)](https://kofiu.archives.ai.kr/harness/)
 [![외부 전송](https://img.shields.io/badge/외부_전송-0_B-1f4e79?style=for-the-badge)](https://kofiu.archives.ai.kr/harness/#analyzer)
 [![통합검색](https://img.shields.io/badge/통합검색-43_채널-6a1b9a?style=for-the-badge)](https://korea.archives.ai.kr/)
+[![Chrome 확장](https://img.shields.io/badge/Chrome_확장-제로_전송_AI_프롬프트_가드-7ae0a8?style=for-the-badge)](https://chromewebstore.google.com/detail/kiabeiceafhgbcpaaajammnglaedepfb)
+[![Chrome 확장](https://img.shields.io/badge/Chrome_확장-Korea_Archive_43-d6a854?style=for-the-badge)](https://chromewebstore.google.com/detail/nddokpjpcjcahbnoolmkbefdkfploldk)
 [![에이전트 웹](https://img.shields.io/badge/에이전트_웹-라이브_35_/_35-1f6feb?style=for-the-badge)](https://korea-archive-mcp.vercel.app/agentic-web)
 [![디자인 감사](https://img.shields.io/badge/디자인_17선-100.0_A+-b8860b?style=for-the-badge)](https://changgi.archives.ai.kr/#today)
 [![A4 1장 브리핑](https://img.shields.io/badge/A4_1장_브리핑-7곳-8d6e63?style=for-the-badge)](https://changgi.archives.ai.kr/#today)
