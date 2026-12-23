@@ -39,7 +39,7 @@
 | **논문** | 석사학위논문 「Xen 가상화 환경에서의 I/O 전달 과정 개선을 통한 SSD 성능 향상」(2013, 49p, 최대 **40.45%** 향상) · 한국정보과학회 2012 한국컴퓨터종합학술대회 **1편** |
 | **상훈** | 행정안전부 **장관표창**(2022, 혁신행정 유공) · 한국지능정보사회진흥원 **우수상**(2021, 공공 빅데이터 분석·시각화) |
 | **공개 자산** | 라이브 **228점** · Chrome 확장 **2종** 공개(Zero-Leak AI Guard v1.1.0 · Korea Archive 43 v1.1.0) · 디자인 17선 **100.0 A+** · **29/29** 라이브 PASS · [2026 회고 티켓](https://changgi.archives.ai.kr/retro-2026.html) **100.0 A+** |
-| **시험** | `nextsast` pytest **1,310** 통과(171룰) · `kofiu-harness` **690/690**(엣지 포함 · 깨끗한 클론 395/565) · `archive-bm-tools` **176/176** · 논문 v20 재현 **15/15** |
+| **시험** | `nextsast` pytest **1,579** 통과(171룰 · v7.3.0) · `kofiu-harness` **690/690**(엣지 포함 · 깨끗한 클론 395/565) · `archive-bm-tools` **176/176** · 논문 v20 재현 **15/15** |
 | **실전 하네스** | **2대** — `cinema-kinetic-video` v2.1 (스토리보드 JSON → 시네마 영상 · `--export-srt` 자막) · `ui-craft-and-anti-slop` v1.2.1 (core 6 + extended 9 · 전시장 28곳 **100.0 A+**) |
 | **소개 영상** | **44.0초** 1280×720 — 히어로·필름 섹션에서 누를 때 재생 ([보기](https://changgi.archives.ai.kr/#film) · [파일](https://changgi.archives.ai.kr/assets/media/song-changgi-intro-2026.mp4)) |
 | **연락** | [warpies@gmail.com](mailto:warpies@gmail.com) · [GitHub](https://github.com/changgi) · [블로그](https://blog.naver.com/chgsong) |
@@ -156,7 +156,7 @@
 
 | # | 작품 | 핵심 수치 |
 |---|---|---|
-| 01 | **[archive-tools](https://archive-tools-web.archives.ai.kr/presentation/studio.html?tour=1)** — 고문서 한 장, 1분이면 읽힌다. | 13 MCP 도구 · 726 문서 · 939 ms · A4 1장 브리핑 |
+| 01 | **[archive-tools](https://archive-tools-web.archives.ai.kr/presentation/studio.html?tour=1)** — 고문서 한 장, 1분이면 읽힌다. | 17 MCP 도구 · 726 문서 · 939 ms · A4 1장 브리핑 |
 | 04 | **[korea-archive-mcp](https://korea.archives.ai.kr/)** — 8개국 43채널, 한 문장으로. | 43 채널 · 8 개국 · 20 도구 · 골든 181/181 · [에이전트 웹 35/35](https://korea-archive-mcp.vercel.app/agentic-web) |
 | 08 | **[project-eun](https://project-eun.archives.ai.kr/)** — 20년 기관사가 스크롤이 되다. | 24 연혁 · 5 단계 · A4 연구 브리핑 |
 | 10 | **[archives-restore-kr](https://archives-restore-kr.archives.ai.kr/)** — 훼손된 기록, 복원 전에 진단한다. | 45 사례 · 8 발주 문서 · A4 보존 브리핑 · KO·EN |
@@ -167,7 +167,7 @@
 
 | # | 작품 | 핵심 수치 |
 |---|---|---|
-| 03 | **[archive-bm-tools](https://archive-bm-tools-web.archives.ai.kr/promo/)** — 보존기간을, 에이전트가 답한다. | 10,084 기준표 행 · 176/176 시험 · 16/16 실호출 |
+| 03 | **[archive-bm-tools](https://archive-bm-tools-web.archives.ai.kr/promo/)** — 보존기간을, 에이전트가 답한다. | 10,084 기준표 행 · 14 MCP 도구 · 176/176 시험 · 16/16 실호출 |
 | 05 | **[UC137 · public-ax](https://changgi.archives.ai.kr/public-ax.html)** — 공무원이 만든 MCP 3종, 무대에 서다. | 12.18 발제 · 3 서버 · 44 도구 |
 | 07 | **[open-go-kr-archive](https://open-go-kr-archive.archives.ai.kr/)** — 112만 건의 공개 판정을, 다시 계산하다. | 112만 건 · 5 판정 프리셋 · A4 결재 브리핑 |
 | 09 | **[nara-ai-project](https://nara-ai-project.archives.ai.kr/)** — 판독에서 이관까지, 11단계. | 11 단계 · 47 MCP 도구 · A4 심의 브리핑 |
@@ -212,7 +212,7 @@
 
 | # | 작품 | 핵심 수치 |
 |---|---|---|
-| 21 | **[nextsast](https://nextsast.archives.ai.kr/)** — 소스 24개 언어, 한 번에 훑는다. | 171 SAST 룰 · **1,310 테스트 통과** · CI 게이트 28개 저장소 |
+| 21 | **[nextsast](https://nextsast.archives.ai.kr/)** — 소스 24개 언어, 한 번에 훑는다. | 171 SAST 룰 · **1,579 테스트 통과** · v7.3.0 토너먼트·가속(5,000파일 14.15초) · CI 게이트 28개 저장소 |
 | 22 | **[eduzoom](https://eduzoom.archives.ai.kr/)** — 강의 중 화면, 어디든 확대. | v3.1.1 · 27 단축키 · 1,356 줄 · 검사 16/16 |
 
 ---
@@ -248,7 +248,7 @@ Chrome 웹 스토어 게시자 한도 2/2와 상향 거절(2027-01-05 재신청 
 | 지표 | 값 | 무엇을 센 것인가 |
 |---|---|---|
 | 회귀 시험 | **690 / 690** | `kofiu-harness` 통합 검사 — 엣지 포함 · 자산 환경 (깨끗한 클론 395 / 565) · 2026-12-17 실측 |
-| 테스트 | **1,310 passed** | `nextsast` pytest 171룰 기준 (2026-12-17 실측 · 같은 날 CI 로그 1,316) |
+| 테스트 | **1,579 passed** | `nextsast` pytest 171룰 기준 (2026-12-23 v7.3.0 실측 · 2 skipped) |
 | 재현 검증 | **15 / 15** | `korea-records-paper-v20` `./verify.sh` — 정본 수치 15항 · 투고 부속 8종 · 저장소 14파일 |
 | 회귀 시험 | **176 / 176** | `archive-bm-tools` 스킬 45종 계산·보호 훅 (Python 3.10–3.13) |
 | 검색 채널 | **43 채널** | `korea-archive-mcp` — 국내 20 · 국외 21 · 자체 2 |
@@ -257,7 +257,7 @@ Chrome 웹 스토어 게시자 한도 2/2와 상향 거절(2027-01-05 재신청 
 | 공개 작품 | **228 점** | 5개 제품군(G1~G5) · 228개 주소 전수 HTTP 200 — 2026-12-16 실측 |
 | AI 자격·수료 | **3,574건** | 9개 기관 — Microsoft Learn 배지 3,541 포함 · `#credentials` · 2026-12-17 실측 |
 | 크롬 확장 | **2종 공개 · 1종 Edge 심사 중** | Zero-Leak AI Guard v1.1.0(12.19) · Korea Archive 43 v1.1.0(12.20) Chrome 웹 스토어 공개 · NextSAST GitHub PR Guard v1.0.0 Edge In review(0RDCKDHZ4Q6C) · 공공문체·Humanizer v1.0.0 제출 중 |
-| 저서 | **11종 17권 1,866쪽** | 부크크 국문 5권 · Amazon 영문 6권 판매 중 · 12.20 KDP 영어판 2종 In review · AI 캐럴 12곡 |
+| 저서 | **13종 20권 2,102쪽** | 부크크 국문 5권 · Amazon 영문 6권 판매 중 · 12.23 Ship Your Extension 페이퍼백 출간 · 새 책 2종 심사 중(부크크 742553 · KDP 8R10B5DTJYJ) · AI 캐럴 12곡 |
 | MS Learn | **3,541 배지 · 855 트로피 · 4,396 성취 · 5,474,225 XP · 수준 20** | 공개 프로필 실측 2026-12-17 19:31 ([프로필](https://learn.microsoft.com/ko-kr/users/changgisong-2033/)) · 256회차 카탈로그 100% 완주 · 미취득 0 |
 | 문서 AI | **999 total · 996 passed · 0 failed** | `doc-ai-rag-ops` pytest 132파일 · KORIE 704/1785(0.3944) · 범위 밖 질문 20/20 기권 — [제품 소개](https://changgi.archives.ai.kr/doc-ai-rag-ops/) |
 | 골든 시험 | **181 / 181** | `korea-archive-mcp` — 기관 지연과 코드 결함을 구분하고 Open Agentic Web 계층을 포함(0 오류 · 0 경고, 2026-12-07) |
@@ -292,6 +292,7 @@ Chrome 웹 스토어 게시자 한도 2/2와 상향 거절(2027-01-05 재신청 
 | 2026.12.19~20 | **크롬 확장 4종 · 첫 유료화(Polar)** | Zero-Leak AI Guard v1.1.0(Pro — 월 $4.99·평생 $29) Chrome 웹 스토어 공개(12.19) · Korea Archive 43 v1.1.0 공개(12.20) · NextSAST GitHub PR Guard v1.0.0 Edge In review(Store ID 0RDCKDHZ4Q6C, 12.20) · 공공문체·Humanizer 교정기 v1.0.0 제출 중 · Chrome 웹 스토어 게시자 한도 2/2 |
 | 2026.12.20 | **저서 11종 17권 1,866쪽 · KDP 영어판 2종 In review** | AI 캐럴 12곡 공개 출품(12장르·30분 11초) · KDP MCP in the Real World($5.99·ASIN A33MQ96N27ZQOW) · What the Season Left Behind($2.99·ASIN A28MSV5QP1YNRC) Publish → In review · 부크크 『108만 건의 의심거래, AI로 30분』(726736) 심사 중 |
 | 2026.12.20 | **영상 공모전 4개 대회 6건 접수 · NextSAST CI 게이트 28개 저장소** | Flick 《첫눈의 온도》·《그 빛나는 기록》 EP02 · 제주AI국제시네마어워즈 《할머니의 이름》(JEJU27-XRPZC)·《첫눈의 온도》(JEJU27-MG8PC) · Chicago 《빈칸》(Order #31592443) · AARON 《첫눈의 온도》 · SCENE 《그 빛나는 기록》 EP03~05 완성(5화·QC 12/12) · CI 게이트 28곳(6차 7곳 추가 · 5차 강화 353→279) |
+| 2026.12.23 오후 | **NextSAST v7.3.0 토너먼트·가속 · MCP 3종 토큰 −86.1% · Track B 270곡 · 새 책 3권** | 병렬 후보 토너먼트가 오탐 12→0 자동 채택(`ecf5761` · 점수 0.688448) · 주석·정규식 캐시 + `--workers` 샤딩으로 5,000파일 64.02초 → 49.43초(단일)·14.15초(4워커, 3.49×), 골든 −51.5%, pytest 1,579 · MCP 3종 66,376 → 9,254 토큰(ai-dev-toolkit v3.76.0 스킬 70) · 《그 빛나는 기록》 Track B 27편 270곡(검증 270/270 · 1,701파일 9.97GB) · 저서 13종 20권 2,102쪽 |
 | 2026.12 | **2026 비 마이 에이전트** (과기정통부·NIA 주최, 카카오 주관) | 팀 「창기창기」 **접수번호 0381** · `archive-tools` 출품 (기획서 22쪽 · 5분 시연 영상 · 운영 엔드포인트) |
 | 2026.12.07 오후 | **Open Agentic Web · Retention Keeper · 크레딧 · 출품판** | `korea-archive-mcp` **43채널 2에이전트 라이브 35/35**([에이전트 웹](https://korea-archive-mcp.vercel.app/agentic-web)) · Codegeist **Retention Keeper**(4팩 51규칙·테스트 83) · **Cloudflare Project Alexandria** 제출(15:39) · OMNI 프레스킷 6쪽×2 · 《그 빛나는 기록》 **9분 53초** · 「AI 불씨」 **2분 52초** |
 | 2026.12.07 | **2026 회고 티켓 롤** · 골든 180 · 무키 법령 챗봇 | [회고 페이지](https://changgi.archives.ai.kr/retro-2026.html) 100.0 A+ · `korea-archive-mcp` #532 종료 → **180/180** · `archives-law-chatbot` v11.1 **57조문** · KoFIU 12화면·데모 10쪽·마켓 7/7 **100.0 A+** |
@@ -307,7 +308,7 @@ Chrome 웹 스토어 게시자 한도 2/2와 상향 거절(2027-01-05 재신청 
 - **블로그 「그 빛나는 기록」** — [blog.naver.com/chgsong](https://blog.naver.com/chgsong)
 - **Instagram** — [@changgi2021](https://www.instagram.com/changgi2021/) · **Threads** — [@changgisong](https://www.threads.com/@changgisong)
 
-### 📚 저서 — 11종 · 17권 (2026.12.20 · 합계 1,866쪽)
+### 📚 저서 — 13종 · 20권 (2026.12.23 · 합계 2,102쪽)
 
 | # | 제목 | 분야 | 쪽수 (한 / 영) | 구성 · 실측 |
 |---|---|---|---|---|
@@ -322,8 +323,10 @@ Chrome 웹 스토어 게시자 한도 2/2와 상향 거절(2027-01-05 재신청 
 | 9 | **『공공금융 온프레미스 AI와 전자문서 지능화 실무』** | 공공금융 · 발주 실무 | 123 / — | 신국판 152×225 · 4부 12장·부록 2 · **12.15 압화 에디션** |
 | 10 | ***Practical AI Starts with a Harness*** | 기록·금융·보안 실무 | — / 113 | 6×9 in · ISBN 979-8-1538-7889-8 · $12.99 · 12.18 출간 |
 | 11 | ***Do It Yourself: Step by Step*** | 1인 개발 워크플로 | — / 385 | 6×9 in · ISBN 979-8-1539-1347-6 · $16.99 · 12.18 출간 |
+| 12 | **『숫자로 증명하는 성능 최적화』**<br>*Measuring & Scaling AI Agents and MCP Servers* | AI 에이전트·MCP 실측 | 82 / 82 | A5·6×9 in · 부크크 전자책 742553 심사요청 10,900원 · KDP Paperback 8R10B5DTJYJ · ISBN 979-8-1559-8367-5 · $12.99 · In review · 12.23 |
+| 13 | ***Ship Your Extension to Chrome, Edge & Firefox*** | 크로스브라우저 확장 배포 | — / 72 | 6×9 in · ISBN 979-8-1559-4021-0 · $8.99 · 12.23 13:22 출간 |
 
-전 17권 **epubcheck 5.4.0 오류·경고 0**(12.15 신간 3종은 부크크 제작 게이트도 PASS), Amazon KDP·애플 북스 규격(표지 1600×2560 · EPUB 3.0 · Kindle Create DOCX). 부크크 국문 종이책 5권 판매 중, Amazon KDP 영문 6권 판매 중 — ISBN 발급 전. 2026.12.20에는 KDP 영어 두 권이 더해져 **In review**입니다 — *MCP in the Real World*($5.99 · ASIN A33MQ96N27ZQOW), *What the Season Left Behind*($2.99 · ASIN A28MSV5QP1YNRC). 부크크 『108만 건의 의심거래, AI로 30분』(726736)은 심사 중입니다. 표지와 실측 쪽수는 [포트폴리오 저서 섹션](https://changgi.archives.ai.kr/#books)에 있습니다.
+전 20권 **epubcheck 5.4.0 오류·경고 0**(12.15 신간 3종은 부크크 제작 게이트도 PASS), Amazon KDP·애플 북스 규격(표지 1600×2560 · EPUB 3.0 · Kindle Create DOCX). 부크크 국문 종이책 5권 판매 중, Amazon KDP 영문 6권 판매 중 — ISBN 발급 전. 2026.12.20에는 KDP 영어 두 권이 더해져 **In review**입니다 — *MCP in the Real World*($5.99 · ASIN A33MQ96N27ZQOW), *What the Season Left Behind*($2.99 · ASIN A28MSV5QP1YNRC). 부크크 『108만 건의 의심거래, AI로 30분』(726736)은 심사 중입니다. 2026.12.23 오후에는 세 권이 더해졌습니다 — 『숫자로 증명하는 성능 최적화』(국문 A5 82쪽 · 부크크 전자책 742553 심사요청 10,900원), *Measuring & Scaling AI Agents and MCP Servers*(영문 6×9 in 82쪽 · KDP Paperback 8R10B5DTJYJ · ISBN 979-8-1559-8367-5 · $12.99 · In review · Kindle 2027-01-03 09:10 예약), *Ship Your Extension to Chrome, Edge & Firefox*(영문 Paperback 72쪽 · ISBN 979-8-1559-4021-0 · $8.99 · 12.23 13:22 KST 출간). 표지와 실측 쪽수는 [포트폴리오 저서 섹션](https://changgi.archives.ai.kr/#books)에 있습니다.
 
 ---
 
@@ -335,10 +338,10 @@ Chrome 웹 스토어 게시자 한도 2/2와 상향 거절(2027-01-05 재신청 
 
 - **44-second intro film** — 1280×720, five scenes, playing from the hero and film sections (GitHub Pages Range **206**, poster 44 KB). [Watch](https://changgi.archives.ai.kr/#film)
 - **“Huolong Jinjun” cut, 1 min 54 s** — 1920×1080, fourteen cards of short lines turning on the 102 BPM downbeat, a 16-cue .srt and a poster, as the third tab of the KoFIU lecture portal’s intro. [Watch](https://kofiu.archives.ai.kr/#intro)
-- **Tests that ran today** — `nextsast` (171 rules) passes **1,310** pytest cases; `kofiu-harness` holds **690/690** checks (edge suites included); paper v20 reproduces **15/15** canonical figures through `./verify.sh`.
+- **Tests that ran today** — `nextsast` (171 rules) passes **1,579** pytest cases; `kofiu-harness` holds **690/690** checks (edge suites included); paper v20 reproduces **15/15** canonical figures through `./verify.sh`.
 - **Two working harnesses** — **[cinema-kinetic-video](https://github.com/changgi/kofiu-ai-lecture-2026/tree/main/tools/cinema-kinetic-harness)** v2.1 turns a JSON storyboard into a cinematic explainer with beat-synced cuts and `--export-srt` captions (it built the intro film), and **[ui-craft-and-anti-slop](https://github.com/changgi/changgi-portfolio/tree/main/tools/ui-craft-harness)** v1.1 audits six UI rules across the whole gallery (**29/29** PASS; defect fixtures 5/6 FAIL, clean fixtures 6/6 PASS).
-- **Books** — eleven titles in seventeen volumes (1,866 pages): *The Secret Diaries of Old Joseon*, *The Zero-Leak AI Playbook*, *Solo Ship*, *Air-Gapped Finance*, *MCP in the Real World*, the poetry collection *What the Season Left Behind*, three pressed-leaf editions finished on 15 December 2026 and two English titles published on 18 December (*Practical AI Starts with a Harness*, 113 pp.; *Do It Yourself: Step by Step*, 385 pp.). Two more English editions went up on Amazon KDP on 20 December and are in review: *MCP in the Real World* ($5.99, ASIN A33MQ96N27ZQOW) and *What the Season Left Behind* ($2.99, ASIN A28MSV5QP1YNRC). [Covers and page counts](https://changgi.archives.ai.kr/#books)
-- **archive-tools** — 726 old Korean documents through 13 MCP tools, with evidence for 373 damaged gaps. [Live](https://archive-tools-web.archives.ai.kr/presentation/studio.html?tour=1)
+- **Books** — thirteen titles in twenty volumes (2,102 pages): *The Secret Diaries of Old Joseon*, *The Zero-Leak AI Playbook*, *Solo Ship*, *Air-Gapped Finance*, *MCP in the Real World*, the poetry collection *What the Season Left Behind*, three pressed-leaf editions finished on 15 December 2026 and two English titles published on 18 December (*Practical AI Starts with a Harness*, 113 pp.; *Do It Yourself: Step by Step*, 385 pp.). Two more English editions went up on Amazon KDP on 20 December and are in review: *MCP in the Real World* ($5.99, ASIN A33MQ96N27ZQOW) and *What the Season Left Behind* ($2.99, ASIN A28MSV5QP1YNRC). On 23 December three volumes joined the shelf: 숫자로 증명하는 성능 최적화 (Korean, A5, 82 pp.; Bookkku e-book 742553 in review, KRW 10,900), *Measuring & Scaling AI Agents and MCP Servers* (English, 82 pp.; KDP paperback 8R10B5DTJYJ, ISBN 979-8-1559-8367-5, $12.99, in review; Kindle on 3 January 2027 at 09:10) and *Ship Your Extension to Chrome, Edge & Firefox* (English paperback, 72 pp., ISBN 979-8-1559-4021-0, $8.99, published 23 December at 13:22 KST). [Covers and page counts](https://changgi.archives.ai.kr/#books)
+- **archive-tools** — 726 old Korean documents through 17 MCP tools, with evidence for 373 damaged gaps. [Live](https://archive-tools-web.archives.ai.kr/presentation/studio.html?tour=1)
 - **kofiu-harness** — **0 bytes** leave the browser; **690/690** checks including edge suites. [Live](https://kofiu.archives.ai.kr/harness/)
 - **korea-archive-mcp** — one Korean sentence searches **43 archives** in 8 countries, with a golden set at **181/181**. Its **Open Agentic Web** layer lets any agent ask the archive directly: two agents, five site tools, seventeen public spec paths, live **35/35**. [Agentic site](https://korea-archive-mcp.vercel.app/agentic-web)
 - **Retention Keeper** — a Forge app for Jira and Confluence that judges retention and disposal against statutory packs (four packs, **51 rules**, **83 tests**), keeps an append-only audit ledger in `@forge/kvs` and hashes each brief over its canonical facts. Built for Codegeist 2026; deployment remains.
